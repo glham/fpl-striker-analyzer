@@ -3031,3 +3031,276 @@ event,pid,team,opp,xg,xgot,body,situation,type,x,y,bc,goal,pen
 16363656,1395746,Everton,Brentford,0.1151,0.4733,head,fast-break,save,8.5,54.2,False,False,False
 16363656,1627560,Everton,Brentford,0.0197,0.0873,right-foot,corner,save,24.8,40.9,False,False,False
 16363656,861970,Everton,Brentford,0.0162,0.0,left-foot,set-piece,miss,26.3,59.7,False,False,False
+16363673,865912,Nottingham Forest,Chelsea,0.1319,0.5318,right-foot,assisted,goal,9.0,55.1,True,True,False
+16363673,1199282,Nottingham Forest,Chelsea,0.0106,0.1311,left-foot,set-piece,save,24.1,35.1,False,False,False
+16363673,1003334,Nottingham Forest,Chelsea,0.0958,0.2405,left-foot,assisted,save,12.2,54.2,False,False,False
+16363673,1003334,Nottingham Forest,Chelsea,0.0579,0.1121,left-foot,assisted,save,20.7,51.3,False,False,False
+16363673,865912,Nottingham Forest,Chelsea,0.7884,0.8073,right-foot,penalty,goal,11.5,50.0,True,True,True
+16363673,865912,Nottingham Forest,Chelsea,0.026,0.0,right-foot,assisted,miss,26.8,60.9,False,False,False
+16363673,865912,Nottingham Forest,Chelsea,0.0211,0.0,right-foot,assisted,block,22.1,39.9,False,False,False
+16363673,865912,Nottingham Forest,Chelsea,0.0397,0.0,right-foot,free-kick,block,27.4,46.8,False,False,False
+16363673,981619,Nottingham Forest,Chelsea,0.0809,0.7002,right-foot,assisted,goal,13.0,46.2,False,True,False
+16363673,997087,Nottingham Forest,Chelsea,0.11,0.1703,left-foot,regular,save,19.3,45.7,False,False,False
+16363673,1403165,Chelsea,Nottingham Forest,0.0585,0.418,head,assisted,save,7.7,43.2,False,False,False
+16363673,1048333,Chelsea,Nottingham Forest,0.0998,0.3824,head,assisted,goal,7.6,46.8,True,True,False
+16363673,1069488,Chelsea,Nottingham Forest,0.0717,0.0,right-foot,set-piece,block,8.1,58.8,False,False,False
+16363673,1069488,Chelsea,Nottingham Forest,0.0232,0.0,right-foot,assisted,miss,21.6,61.3,False,False,False
+16363673,948261,Chelsea,Nottingham Forest,0.1003,0.0,right-foot,corner,miss,9.3,57.4,False,False,False
+16363673,1048333,Chelsea,Nottingham Forest,0.7232,0.9245,left-foot,regular,goal,7.9,46.6,True,True,False
+16363673,879349,Chelsea,Nottingham Forest,0.0265,0.0,left-foot,assisted,block,26.2,54.8,False,False,False
+16363673,1069488,Chelsea,Nottingham Forest,0.064,0.0,right-foot,regular,block,18.7,68.5,False,False,False
+16363673,948261,Chelsea,Nottingham Forest,0.0188,0.0,right-foot,set-piece,miss,25.8,40.2,False,False,False
+16363671,803185,Leeds United,Coventry City,0.0934,0.0,right-foot,fast-break,block,11.4,66.3,False,False,False
+16363671,1118177,Leeds United,Coventry City,0.0261,0.0,head,corner,miss,11.0,44.2,False,False,False
+16363671,282229,Leeds United,Coventry City,0.1013,0.0,head,set-piece,miss,6.7,41.8,False,False,False
+16363671,355528,Leeds United,Coventry City,0.0758,0.0,left-foot,assisted,miss,21.3,58.1,False,False,False
+16363671,929132,Leeds United,Coventry City,0.5474,0.3081,left-foot,assisted,save,12.5,49.5,False,False,False
+16363671,866191,Leeds United,Coventry City,0.4487,0.3099,left-foot,assisted,goal,9.9,43.7,True,True,False
+16363671,871886,Leeds United,Coventry City,0.0621,0.0,right-foot,assisted,miss,19.1,48.4,False,False,False
+16363671,865523,Leeds United,Coventry City,0.0666,0.0,right-foot,fast-break,miss,13.2,34.8,False,False,False
+16363671,372344,Leeds United,Coventry City,0.162,0.0797,right-foot,assisted,save,7.4,33.8,False,False,False
+16363671,866191,Leeds United,Coventry City,0.144,0.3002,left-foot,assisted,goal,14.7,50.4,False,True,False
+16363671,847097,Leeds United,Coventry City,0.0506,0.0,right-foot,regular,miss,13.6,47.7,False,False,False
+16363671,372344,Leeds United,Coventry City,0.3277,0.8616,head,set-piece,goal,7.3,48.6,True,True,False
+16363671,865523,Leeds United,Coventry City,0.0288,0.0308,right-foot,regular,save,12.8,28.9,False,False,False
+16363671,1118177,Leeds United,Coventry City,0.0449,0.0,left-foot,regular,block,19.9,32.4,False,False,False
+16363671,847097,Leeds United,Coventry City,0.1631,0.0,left-foot,corner,miss,7.1,45.4,False,False,False
+16363671,827681,Leeds United,Coventry City,0.1105,0.0,right-foot,corner,block,4.1,58.5,False,False,False
+16363671,827681,Leeds United,Coventry City,0.1034,0.0,right-foot,corner,block,4.1,58.5,False,False,False
+16363671,929132,Leeds United,Coventry City,0.0241,0.0,right-foot,corner,block,10.9,71.8,False,False,False
+16363671,865523,Leeds United,Coventry City,0.0103,0.0,right-foot,corner,miss,21.0,30.4,False,False,False
+16363671,865523,Leeds United,Coventry City,0.1229,0.0,right-foot,regular,block,8.6,35.0,False,False,False
+16363671,929132,Leeds United,Coventry City,0.0198,0.0,right-foot,corner,miss,18.0,68.5,False,False,False
+16363671,847097,Leeds United,Coventry City,0.0834,0.0,right-foot,assisted,miss,17.6,51.1,False,False,False
+16363671,911851,Coventry City,Leeds United,0.0251,0.0,right-foot,assisted,block,25.9,55.8,False,False,False
+16363671,1402791,Coventry City,Leeds United,0.122,0.1843,head,corner,save,4.8,44.8,False,False,False
+16363671,846061,Coventry City,Leeds United,0.0421,0.2576,right-foot,regular,save,2.4,60.9,False,False,False
+16363671,911851,Coventry City,Leeds United,0.1304,0.2712,left-foot,corner,save,13.5,45.0,False,False,False
+16363671,837495,Coventry City,Leeds United,0.0298,0.0,right-foot,regular,block,20.6,40.7,False,False,False
+16363671,837495,Coventry City,Leeds United,0.0156,0.0,right-foot,corner,miss,20.6,43.2,False,False,False
+16363671,1514916,Coventry City,Leeds United,0.1792,0.0,right-foot,fast-break,block,15.7,53.4,False,False,False
+16363671,837495,Coventry City,Leeds United,0.0182,0.0,right-foot,throw-in-set-piece,block,25.6,51.1,False,False,False
+16363672,886363,Manchester United,Brentford,0.2405,0.0,right-foot,assisted,blocked-off-line,11.7,51.9,False,False,False
+16363672,288205,Manchester United,Brentford,0.0151,0.0,right-foot,set-piece,miss,22.5,30.6,False,False,False
+16363672,886363,Manchester United,Brentford,0.0307,0.0,head,assisted,block,10.6,42.8,False,False,False
+16363672,1465865,Manchester United,Brentford,0.0322,0.0484,left-foot,assisted,save,16.9,75.0,False,False,False
+16363672,1142175,Manchester United,Brentford,0.0331,0.0,left-foot,assisted,block,23.7,47.9,False,False,False
+16363672,149380,Manchester United,Brentford,0.0935,0.0,head,corner,miss,4.1,43.3,False,False,False
+16363672,1465865,Manchester United,Brentford,0.0633,0.0941,left-foot,corner,save,12.3,67.5,False,False,False
+16363672,149380,Manchester United,Brentford,0.1964,0.0,head,set-piece,blocked-off-line,3.5,44.9,False,False,False
+16363672,927083,Manchester United,Brentford,0.1059,0.0,left-foot,free-kick,block,19.7,60.9,False,False,False
+16363672,331737,Manchester United,Brentford,0.0552,0.0,left-foot,fast-break,post,26.0,52.1,False,False,False
+16363672,1397168,Manchester United,Brentford,0.1017,0.0669,left-foot,assisted,save,10.2,37.4,False,False,False
+16363672,917007,Manchester United,Brentford,0.0434,0.0,right-foot,assisted,miss,24.2,58.8,False,False,False
+16363672,927083,Manchester United,Brentford,0.043,0.0,left-foot,assisted,block,21.2,60.0,False,False,False
+16363672,1397168,Manchester United,Brentford,0.1973,0.0,right-foot,regular,block,6.4,46.6,False,False,False
+16363672,859999,Manchester United,Brentford,0.0479,0.0,left-foot,assisted,miss,19.4,41.3,False,False,False
+16363672,1142175,Manchester United,Brentford,0.0228,0.0,right-foot,set-piece,block,21.2,59.3,False,False,False
+16363672,288205,Manchester United,Brentford,0.0865,0.0,right-foot,free-kick,block,19.2,36.9,False,False,False
+16363672,288205,Manchester United,Brentford,0.0253,0.0,right-foot,regular,block,22.5,32.8,False,False,False
+16363672,288205,Manchester United,Brentford,0.0175,0.0,right-foot,assisted,miss,9.2,72.9,False,False,False
+16363672,1397168,Manchester United,Brentford,0.3675,0.0,head,assisted,miss,4.2,44.3,False,False,False
+16363672,288205,Manchester United,Brentford,0.0417,0.0,head,assisted,miss,11.9,46.9,False,False,False
+16363672,149380,Manchester United,Brentford,0.039,0.5111,head,corner,save,8.4,44.0,False,False,False
+16363672,971037,Manchester United,Brentford,0.3132,0.0,left-foot,corner,blocked-off-line,3.0,56.3,False,False,False
+16363672,149380,Manchester United,Brentford,0.1198,0.0,head,corner,post,2.1,40.3,False,False,False
+16363672,917007,Manchester United,Brentford,0.097,0.0626,right-foot,assisted,save,9.0,68.5,False,False,False
+16363672,1006387,Brentford,Manchester United,0.4351,0.5209,right-foot,assisted,goal,9.0,63.2,True,True,False
+16363672,576384,Brentford,Manchester United,0.6584,0.8959,right-foot,corner,goal,4.0,52.2,True,True,False
+16363672,972421,Brentford,Manchester United,0.0209,0.0,right-foot,corner,block,11.4,35.0,False,False,False
+16363672,1006387,Brentford,Manchester United,0.4135,0.0,right-foot,assisted,miss,9.7,35.2,False,False,False
+16363672,972421,Brentford,Manchester United,0.0111,0.0,head,corner,miss,7.5,63.1,False,False,False
+16363672,1020680,Brentford,Manchester United,0.0648,0.0,right-foot,fast-break,miss,20.9,69.6,False,False,False
+16363672,1020680,Brentford,Manchester United,0.0377,0.0,right-foot,throw-in-set-piece,block,7.6,30.3,False,False,False
+16363672,113956,Brentford,Manchester United,0.3736,0.4701,left-foot,assisted,goal,7.7,46.2,True,True,False
+16363672,1106451,Brentford,Manchester United,0.2084,0.0,left-foot,fast-break,block,13.7,57.7,False,False,False
+16363672,1020680,Brentford,Manchester United,0.0364,0.0,right-foot,fast-break,block,20.2,32.5,False,False,False
+16363672,113956,Brentford,Manchester United,0.1091,0.0531,right-foot,assisted,goal,15.6,50.8,False,True,False
+16363672,1064697,Brentford,Manchester United,0.0643,0.0,left-foot,assisted,miss,18.5,47.5,False,False,False
+16363670,1103589,Ipswich Town,Aston Villa,0.0593,0.0,left-foot,fast-break,miss,61.9,47.9,False,False,False
+16363670,875137,Ipswich Town,Aston Villa,0.084,0.0,right-foot,assisted,block,9.8,35.8,False,False,False
+16363670,973556,Ipswich Town,Aston Villa,0.0243,0.0583,right-foot,assisted,save,25.4,31.7,False,False,False
+16363670,963493,Ipswich Town,Aston Villa,0.0182,0.0,left-foot,regular,miss,13.2,31.5,False,False,False
+16363670,973556,Ipswich Town,Aston Villa,0.0233,0.0,right-foot,assisted,miss,21.3,33.1,False,False,False
+16363670,973556,Ipswich Town,Aston Villa,0.0419,0.0601,right-foot,fast-break,save,22.5,34.4,False,False,False
+16363670,963493,Ipswich Town,Aston Villa,0.0757,0.642,head,assisted,goal,8.2,41.7,False,True,False
+16363670,963493,Ipswich Town,Aston Villa,0.0785,0.0,left-foot,assisted,miss,8.8,35.2,False,False,False
+16363670,973556,Ipswich Town,Aston Villa,0.0398,0.0154,right-foot,free-kick,save,27.5,48.3,False,False,False
+16363670,1128844,Ipswich Town,Aston Villa,0.1013,0.0,right-foot,regular,block,10.8,55.8,False,False,False
+16363670,1128844,Ipswich Town,Aston Villa,0.1569,0.639,left-foot,corner,goal,8.0,43.9,True,True,False
+16363670,973556,Ipswich Town,Aston Villa,0.0649,0.0,left-foot,assisted,block,12.5,38.9,False,False,False
+16363670,825719,Ipswich Town,Aston Villa,0.0235,0.0,right-foot,assisted,miss,21.6,63.0,False,False,False
+16363670,921005,Ipswich Town,Aston Villa,0.0393,0.0,right-foot,assisted,miss,11.1,34.6,False,False,False
+16363670,184661,Aston Villa,Ipswich Town,0.0164,0.0,right-foot,set-piece,miss,18.4,44.7,False,False,False
+16363670,1518931,Aston Villa,Ipswich Town,0.0459,0.0,right-foot,assisted,miss,18.8,49.8,False,False,False
+16363670,1518931,Aston Villa,Ipswich Town,0.0218,0.0,right-foot,assisted,miss,22.2,35.0,False,False,False
+16363670,976263,Aston Villa,Ipswich Town,0.0431,0.0,left-foot,assisted,block,6.0,31.9,False,False,False
+16363670,1518931,Aston Villa,Ipswich Town,0.0595,0.0,left-foot,assisted,block,23.2,43.6,False,False,False
+16363670,864169,Aston Villa,Ipswich Town,0.0983,0.2534,head,corner,save,8.8,44.2,False,False,False
+16363670,250223,Aston Villa,Ipswich Town,0.0464,0.5805,left-foot,regular,save,18.1,63.4,False,False,False
+16363670,826204,Aston Villa,Ipswich Town,0.0503,0.0,right-foot,assisted,block,17.3,51.3,False,False,False
+16363670,1085381,Aston Villa,Ipswich Town,0.0351,0.0367,right-foot,assisted,save,20.1,51.1,False,False,False
+16363670,1085381,Aston Villa,Ipswich Town,0.2348,0.0727,left-foot,fast-break,save,14.4,40.9,False,False,False
+16363670,864169,Aston Villa,Ipswich Town,0.3136,0.2652,head,assisted,save,6.6,44.4,False,False,False
+16363670,980637,Aston Villa,Ipswich Town,0.0959,0.0,head,corner,miss,7.4,48.5,False,False,False
+16363670,1015267,Aston Villa,Ipswich Town,0.3095,0.8904,right-foot,corner,goal,6.9,47.8,True,True,False
+16363670,143334,Aston Villa,Ipswich Town,0.031,0.0,head,corner,block,10.6,52.4,False,False,False
+16363670,1518931,Aston Villa,Ipswich Town,0.0189,0.0427,right-foot,assisted,save,27.9,55.8,False,False,False
+16363670,1631879,Aston Villa,Ipswich Town,0.4056,0.334,left-foot,assisted,goal,14.4,56.8,True,True,False
+16363670,1518931,Aston Villa,Ipswich Town,0.0402,0.0,left-foot,corner,miss,8.8,31.3,False,False,False
+16363670,1631879,Aston Villa,Ipswich Town,0.0598,0.0,left-foot,corner,block,14.8,47.7,False,False,False
+16363670,250223,Aston Villa,Ipswich Town,0.0632,0.0,head,assisted,block,9.5,48.2,False,False,False
+16363670,826204,Aston Villa,Ipswich Town,0.1883,0.0,right-foot,fast-break,miss,15.4,53.4,False,False,False
+16363670,1085381,Aston Villa,Ipswich Town,0.0374,0.0,right-foot,assisted,block,19.2,65.4,False,False,False
+16363668,1085180,Everton,Liverpool FC,0.0109,0.0095,left-foot,assisted,save,32.4,20.8,False,False,False
+16363668,1017392,Everton,Liverpool FC,0.0745,0.0,right-foot,assisted,block,19.2,46.8,False,False,False
+16363668,1627560,Everton,Liverpool FC,0.0317,0.0,right-foot,corner,miss,16.1,55.4,False,False,False
+16363668,861970,Everton,Liverpool FC,0.0681,0.0,left-foot,corner,blocked-off-line,9.8,48.9,False,False,False
+16363668,861970,Everton,Liverpool FC,0.1461,0.0,right-foot,regular,block,9.2,49.5,False,False,False
+16363668,876643,Everton,Liverpool FC,0.0199,0.0,left-foot,assisted,miss,28.3,38.7,False,False,False
+16363668,998253,Everton,Liverpool FC,0.0193,0.0505,right-foot,corner,save,9.3,35.2,False,False,False
+16363668,979563,Everton,Liverpool FC,0.0425,0.0,head,corner,block,4.5,40.2,False,False,False
+16363668,927361,Everton,Liverpool FC,0.0334,0.0,right-foot,assisted,miss,24.7,51.2,False,False,False
+16363668,1395746,Everton,Liverpool FC,0.1489,0.0,head,corner,miss,7.4,53.6,False,False,False
+16363668,1008471,Everton,Liverpool FC,0.0216,0.0,right-foot,assisted,block,26.4,42.7,False,False,False
+16363668,970361,Everton,Liverpool FC,,,left-foot,set-piece,goal,2.7,48.6,False,True,False
+16363668,927361,Everton,Liverpool FC,0.0379,0.0,right-foot,assisted,block,23.1,41.4,False,False,False
+16363668,1395746,Everton,Liverpool FC,0.0156,0.0,head,corner,miss,14.5,46.5,False,False,False
+16363668,927361,Everton,Liverpool FC,0.0459,0.2213,right-foot,free-kick,save,21.0,28.4,False,False,False
+16363668,895324,Liverpool FC,Everton,0.0123,0.0,head,corner,miss,8.8,62.0,False,False,False
+16363668,823941,Liverpool FC,Everton,0.1269,0.0,left-foot,assisted,miss,11.8,61.2,False,False,False
+16363668,925097,Liverpool FC,Everton,0.0374,0.0,right-foot,corner,miss,13.0,53.6,False,False,False
+16363668,1445945,Liverpool FC,Everton,0.0196,0.0,right-foot,corner,miss,25.4,54.4,False,False,False
+16363668,1019322,Liverpool FC,Everton,0.0416,0.0,right-foot,corner,block,19.9,41.0,False,False,False
+16363668,1445625,Liverpool FC,Everton,0.0638,0.0,head,corner,miss,8.6,48.1,False,False,False
+16363668,1019322,Liverpool FC,Everton,0.0799,0.0763,right-foot,assisted,save,18.5,53.4,False,False,False
+16363668,895324,Liverpool FC,Everton,0.0259,0.0,left-foot,regular,block,21.5,42.1,False,False,False
+16363668,895324,Liverpool FC,Everton,0.1027,0.0,head,assisted,miss,7.7,56.1,False,False,False
+16363668,1881902,Liverpool FC,Everton,0.0319,0.0,right-foot,assisted,block,11.0,33.0,False,False,False
+16363668,996952,Liverpool FC,Everton,0.0257,0.0,right-foot,assisted,block,19.5,31.5,False,False,False
+16363668,996952,Liverpool FC,Everton,0.0391,0.0,right-foot,regular,miss,24.1,40.7,False,False,False
+16363668,1881902,Liverpool FC,Everton,0.0392,0.0,left-foot,assisted,block,15.0,68.1,False,False,False
+16363668,151545,Liverpool FC,Everton,0.0372,0.0,head,corner,miss,8.6,57.8,False,False,False
+16363668,895324,Liverpool FC,Everton,0.0501,0.0,left-foot,assisted,miss,19.8,52.1,False,False,False
+16363668,1019322,Liverpool FC,Everton,0.037,0.0,right-foot,assisted,block,23.1,48.7,False,False,False
+16363668,823941,Liverpool FC,Everton,0.4745,0.0,right-foot,assisted,miss,8.8,49.9,False,False,False
+16363668,1019322,Liverpool FC,Everton,0.1509,0.0574,right-foot,fast-break,save,10.7,38.0,False,False,False
+16363668,970361,Liverpool FC,Everton,0.0469,0.0,right-foot,assisted,miss,21.8,60.5,False,False,False
+16363668,823941,Liverpool FC,Everton,0.0789,0.0,right-foot,fast-break,block,18.4,39.3,False,False,False
+16363668,869856,Liverpool FC,Everton,0.065,0.1118,right-foot,assisted,goal,16.0,59.3,False,True,False
+16363666,946695,Brighton & Hove Albion,Newcastle United,0.1751,0.7762,left-foot,regular,save,12.6,54.4,False,False,False
+16363666,946695,Brighton & Hove Albion,Newcastle United,0.1328,0.1762,right-foot,assisted,save,14.4,45.6,False,False,False
+16363666,48480,Brighton & Hove Albion,Newcastle United,0.0178,0.0,right-foot,corner,miss,19.4,35.4,False,False,False
+16363666,1400106,Brighton & Hove Albion,Newcastle United,0.0579,0.4874,left-foot,assisted,save,20.1,44.2,False,False,False
+16363666,48480,Brighton & Hove Albion,Newcastle United,0.0182,0.0,right-foot,assisted,block,23.4,69.5,False,False,False
+16363666,946695,Brighton & Hove Albion,Newcastle United,0.0239,0.0294,head,assisted,save,14.2,55.6,False,False,False
+16363666,997152,Brighton & Hove Albion,Newcastle United,0.1015,0.0,left-foot,throw-in-set-piece,post,3.6,38.0,False,False,False
+16363666,1065588,Brighton & Hove Albion,Newcastle United,0.0262,0.0,right-foot,fast-break,block,10.1,73.6,False,False,False
+16363666,946695,Brighton & Hove Albion,Newcastle United,0.0351,0.2567,left-foot,regular,save,19.4,48.9,False,False,False
+16363666,959628,Brighton & Hove Albion,Newcastle United,0.0207,0.0,right-foot,assisted,miss,24.1,61.1,False,False,False
+16363666,1065588,Brighton & Hove Albion,Newcastle United,0.0198,0.0,right-foot,assisted,miss,21.5,70.3,False,False,False
+16363666,1036269,Brighton & Hove Albion,Newcastle United,0.0558,0.6623,right-foot,assisted,save,21.2,45.5,False,False,False
+16363666,1065588,Brighton & Hove Albion,Newcastle United,0.2302,0.1664,right-foot,fast-break,save,10.7,49.5,False,False,False
+16363666,997152,Brighton & Hove Albion,Newcastle United,0.0326,0.0,right-foot,assisted,miss,19.2,32.4,False,False,False
+16363666,946695,Brighton & Hove Albion,Newcastle United,0.015,0.0,left-foot,regular,miss,29.7,47.0,False,False,False
+16363666,946695,Brighton & Hove Albion,Newcastle United,0.0151,0.0,left-foot,assisted,miss,22.3,75.8,False,False,False
+16363666,48480,Brighton & Hove Albion,Newcastle United,0.1556,0.0,left-foot,regular,miss,9.4,52.1,False,False,False
+16363666,48480,Brighton & Hove Albion,Newcastle United,0.3159,0.3428,left-foot,regular,save,10.4,52.1,False,False,False
+16363666,1405212,Brighton & Hove Albion,Newcastle United,0.0502,0.0,right-foot,corner,miss,17.5,52.6,False,False,False
+16363666,888340,Brighton & Hove Albion,Newcastle United,0.014,0.0,head,corner,block,13.8,41.8,False,False,False
+16363666,1065588,Brighton & Hove Albion,Newcastle United,0.059,0.0,right-foot,corner,block,10.2,55.3,False,False,False
+16363666,997152,Brighton & Hove Albion,Newcastle United,0.0424,0.0,left-foot,corner,block,15.9,60.5,False,False,False
+16363666,1405212,Brighton & Hove Albion,Newcastle United,0.0177,0.0,left-foot,assisted,miss,23.8,68.5,False,False,False
+16363666,1036269,Brighton & Hove Albion,Newcastle United,0.0508,0.0,right-foot,assisted,miss,17.3,51.5,False,False,False
+16363666,1065588,Brighton & Hove Albion,Newcastle United,0.0208,0.0,right-foot,regular,block,20.6,69.1,False,False,False
+16363666,946695,Brighton & Hove Albion,Newcastle United,0.0781,0.0,right-foot,assisted,block,13.5,48.9,False,False,False
+16363666,979232,Newcastle United,Brighton & Hove Albion,0.0431,0.0,right-foot,free-kick,block,24.4,32.5,False,False,False
+16363666,963744,Newcastle United,Brighton & Hove Albion,0.0268,0.0,right-foot,free-kick,miss,52.3,74.6,False,False,False
+16363666,99090,Newcastle United,Brighton & Hove Albion,0.0212,0.0,head,set-piece,miss,12.8,49.3,False,False,False
+16363666,975937,Newcastle United,Brighton & Hove Albion,0.0426,0.0,left-foot,corner,miss,19.3,45.9,False,False,False
+16363666,979232,Newcastle United,Brighton & Hove Albion,0.0799,0.1426,right-foot,assisted,save,9.5,66.4,False,False,False
+16363666,855647,Newcastle United,Brighton & Hove Albion,0.7884,0.6359,right-foot,penalty,goal,11.5,50.0,True,True,True
+16363667,1109771,Crystal Palace,Hull City,0.0405,0.1372,left-foot,corner,goal,15.7,49.5,False,True,False
+16363667,1578999,Crystal Palace,Hull City,0.4396,0.8594,right-foot,fast-break,save,30.7,51.5,False,False,False
+16363667,876599,Crystal Palace,Hull City,0.0955,0.0968,right-foot,assisted,goal,19.7,52.3,False,True,False
+16363667,1106824,Crystal Palace,Hull City,0.0315,0.0475,left-foot,regular,save,17.5,72.2,False,False,False
+16363667,930245,Crystal Palace,Hull City,0.0153,0.0,head,corner,miss,6.7,34.2,False,False,False
+16363667,827243,Crystal Palace,Hull City,0.2777,0.0,right-foot,set-piece,miss,9.0,51.2,False,False,False
+16363667,876599,Crystal Palace,Hull City,0.034,0.0,left-foot,assisted,miss,9.5,31.7,False,False,False
+16363667,935543,Crystal Palace,Hull City,0.059,0.0,left-foot,assisted,block,19.8,57.0,False,False,False
+16363667,935543,Crystal Palace,Hull City,0.1429,0.0,left-foot,throw-in-set-piece,post,8.6,42.8,False,False,False
+16363667,864474,Hull City,Crystal Palace,0.0395,0.5443,right-foot,assisted,goal,18.2,37.1,False,True,False
+16363667,140479,Hull City,Crystal Palace,0.0321,0.0,right-foot,assisted,block,13.0,71.3,False,False,False
+16363667,1125839,Hull City,Crystal Palace,0.4466,0.8104,right-foot,fast-break,save,9.7,58.7,False,False,False
+16363667,911039,Hull City,Crystal Palace,0.0593,0.0,left-foot,assisted,miss,9.2,29.3,False,False,False
+16363667,911039,Hull City,Crystal Palace,0.0398,0.6743,right-foot,regular,goal,10.8,30.9,False,True,False
+16363667,367228,Hull City,Crystal Palace,0.0962,0.7598,head,corner,goal,4.3,58.1,False,True,False
+16363667,100578,Hull City,Crystal Palace,0.0344,0.0,right-foot,corner,miss,17.8,40.9,False,False,False
+16363667,864474,Hull City,Crystal Palace,0.1809,0.0,right-foot,assisted,block,13.2,52.6,False,False,False
+16363667,1125839,Hull City,Crystal Palace,0.1928,0.0,left-foot,regular,block,12.8,56.2,False,False,False
+16363667,1383695,Hull City,Crystal Palace,0.0706,0.0905,left-foot,assisted,save,10.1,30.6,False,False,False
+16363667,1012657,Hull City,Crystal Palace,0.1065,0.0,right-foot,throw-in-set-piece,miss,9.3,63.0,False,False,False
+16363669,1142211,Fulham,Bournemouth,0.0911,0.0,right-foot,corner,block,9.5,48.1,False,False,False
+16363669,988672,Fulham,Bournemouth,0.3737,0.0,right-foot,corner,block,2.9,51.9,False,False,False
+16363669,793167,Fulham,Bournemouth,0.0679,0.3115,head,corner,save,3.9,41.2,False,False,False
+16363669,1546231,Fulham,Bournemouth,0.1709,0.0696,left-foot,assisted,save,13.5,52.9,False,False,False
+16363669,793167,Fulham,Bournemouth,0.0724,0.0,right-foot,regular,miss,17.7,53.8,False,False,False
+16363669,1015256,Fulham,Bournemouth,0.0202,0.0,head,assisted,miss,10.5,61.2,False,False,False
+16363669,1015256,Fulham,Bournemouth,0.7884,0.7906,right-foot,penalty,goal,11.5,50.0,True,True,True
+16363669,1546231,Fulham,Bournemouth,0.042,0.0,right-foot,assisted,block,12.0,68.7,False,False,False
+16363669,1104986,Bournemouth,Fulham,0.1074,0.0987,right-foot,assisted,save,15.0,43.6,False,False,False
+16363669,851596,Bournemouth,Fulham,0.4404,0.9136,right-foot,assisted,goal,3.6,46.4,True,True,False
+16363669,1006069,Bournemouth,Fulham,0.1094,0.4354,head,corner,save,4.8,43.6,False,False,False
+16363669,1464966,Bournemouth,Fulham,0.0297,0.0,left-foot,regular,block,19.4,67.7,False,False,False
+16363669,895576,Bournemouth,Fulham,0.0204,0.0,left-foot,regular,miss,25.6,62.3,False,False,False
+16363669,998490,Bournemouth,Fulham,0.0383,0.0,right-foot,throw-in-set-piece,miss,13.3,41.1,False,False,False
+16363669,895576,Bournemouth,Fulham,0.0395,0.2228,left-foot,free-kick,save,27.1,55.1,False,False,False
+16363669,1464966,Bournemouth,Fulham,0.1134,0.0,left-foot,assisted,miss,1.7,40.3,False,False,False
+16363669,1426228,Bournemouth,Fulham,0.6021,0.5633,right-foot,assisted,save,7.9,44.3,False,False,False
+16363669,1464966,Bournemouth,Fulham,0.0425,0.0,left-foot,assisted,block,23.2,56.9,False,False,False
+16363669,895576,Bournemouth,Fulham,0.3094,0.6716,left-foot,assisted,goal,8.6,43.9,True,True,False
+16363675,1394089,Sunderland,Tottenham Hotspur,0.0991,0.0,left-foot,free-kick,block,22.9,52.1,False,False,False
+16363675,877980,Sunderland,Tottenham Hotspur,0.0695,0.0,head,throw-in-set-piece,block,6.4,58.1,False,False,False
+16363675,2137673,Sunderland,Tottenham Hotspur,0.3298,0.3802,left-foot,assisted,save,9.5,51.9,False,False,False
+16363675,989034,Sunderland,Tottenham Hotspur,0.0369,0.0,right-foot,set-piece,miss,12.8,67.1,False,False,False
+16363675,1171539,Sunderland,Tottenham Hotspur,0.0464,0.0,left-foot,fast-break,miss,8.0,30.5,False,False,False
+16363675,984014,Sunderland,Tottenham Hotspur,0.0672,0.0,right-foot,free-kick,block,23.5,42.1,False,False,False
+16363675,1142675,Sunderland,Tottenham Hotspur,0.0637,0.0,right-foot,assisted,miss,10.8,26.6,False,False,False
+16363675,791190,Tottenham Hotspur,Sunderland,0.0962,0.3748,head,corner,save,7.1,45.0,False,False,False
+16363675,356398,Tottenham Hotspur,Sunderland,0.0058,0.1875,right-foot,corner,goal,0.4,0.6,False,True,False
+16363675,356398,Tottenham Hotspur,Sunderland,0.0323,0.0,right-foot,free-kick,miss,14.5,13.2,False,False,False
+16363675,892673,Tottenham Hotspur,Sunderland,0.5947,0.5472,head,assisted,save,4.6,49.5,False,False,False
+16363675,361420,Tottenham Hotspur,Sunderland,0.0632,0.0,head,assisted,miss,9.5,50.3,False,False,False
+16363675,905163,Tottenham Hotspur,Sunderland,0.0229,0.0,left-foot,assisted,miss,11.3,74.0,False,False,False
+16363675,356398,Tottenham Hotspur,Sunderland,0.5083,0.9032,right-foot,assisted,goal,3.3,44.4,True,True,False
+16363675,998247,Tottenham Hotspur,Sunderland,0.0316,0.0,left-foot,assisted,miss,20.7,36.2,False,False,False
+16363675,962012,Tottenham Hotspur,Sunderland,0.0211,0.0,right-foot,assisted,miss,29.1,54.8,False,False,False
+16363675,873554,Tottenham Hotspur,Sunderland,0.0191,0.0,right-foot,assisted,miss,19.7,28.0,False,False,False
+16363664,1002837,Arsenal,Manchester City,0.0202,0.0,left-foot,regular,block,14.4,30.6,False,False,False
+16363664,958959,Arsenal,Manchester City,0.1133,0.9172,other,corner,goal,0.5,55.4,True,True,False
+16363664,866469,Arsenal,Manchester City,0.0192,0.1316,right-foot,throw-in-set-piece,save,24.7,46.7,False,False,False
+16363664,804508,Arsenal,Manchester City,0.4415,0.0,right-foot,assisted,miss,9.5,49.5,False,False,False
+16363664,836705,Arsenal,Manchester City,0.1011,0.0,right-foot,assisted,block,8.6,65.0,False,False,False
+16363664,958959,Arsenal,Manchester City,0.2267,0.0,right-foot,regular,miss,4.5,59.4,False,False,False
+16363664,804508,Arsenal,Manchester City,0.3027,0.0,head,assisted,post,7.7,49.3,False,False,False
+16363664,966547,Arsenal,Manchester City,0.0314,0.0,left-foot,fast-break,block,16.1,72.8,False,False,False
+16363664,836705,Arsenal,Manchester City,0.4284,0.9223,head,assisted,goal,5.1,48.7,True,True,False
+16363664,836705,Arsenal,Manchester City,0.0811,0.0,right-foot,assisted,miss,8.2,64.6,False,False,False
+16363664,966547,Arsenal,Manchester City,0.0205,0.0944,left-foot,corner,save,21.0,68.9,False,False,False
+16363664,966547,Arsenal,Manchester City,0.0322,0.0,right-foot,assisted,miss,7.4,67.7,False,False,False
+16363664,958959,Arsenal,Manchester City,0.197,0.3678,left-foot,assisted,save,2.4,58.5,False,False,False
+16363664,964994,Manchester City,Arsenal,0.1285,0.0,head,corner,block,5.5,45.2,False,False,False
+16363664,839956,Manchester City,Arsenal,0.0894,0.0,right-foot,assisted,block,9.8,64.6,False,False,False
+16363664,994546,Manchester City,Arsenal,0.0358,0.0,right-foot,free-kick,miss,24.1,28.9,False,False,False
+16363664,1564180,Manchester City,Arsenal,0.0157,0.0,right-foot,set-piece,block,21.3,69.7,False,False,False
+16363664,914309,Manchester City,Arsenal,0.0918,0.0218,right-foot,fast-break,save,15.7,68.6,False,False,False
+16363664,974505,Manchester City,Arsenal,0.0284,0.0,right-foot,assisted,block,25.8,61.2,False,False,False
+16363664,994546,Manchester City,Arsenal,0.0273,0.0,right-foot,assisted,miss,25.1,65.0,False,False,False
+16363664,974505,Manchester City,Arsenal,0.1816,0.7373,right-foot,fast-break,goal,7.2,37.7,False,True,False
+16363664,964994,Manchester City,Arsenal,0.0236,0.0,head,set-piece,miss,9.0,39.8,False,False,False
+16363664,839956,Manchester City,Arsenal,0.0356,0.0907,left-foot,regular,save,22.5,40.5,False,False,False
+16363664,839956,Manchester City,Arsenal,0.2165,0.3251,right-foot,assisted,goal,10.6,43.5,True,True,False
+16363664,964994,Manchester City,Arsenal,0.0357,0.0,head,corner,miss,9.5,56.4,False,False,False
+16363664,974505,Manchester City,Arsenal,0.0652,0.0,right-foot,regular,block,11.4,69.6,False,False,False
+16363664,934386,Manchester City,Arsenal,0.0392,0.0755,right-foot,assisted,save,14.5,31.0,False,False,False
+16363664,839956,Manchester City,Arsenal,0.03,0.0,head,assisted,block,11.8,55.3,False,False,False
