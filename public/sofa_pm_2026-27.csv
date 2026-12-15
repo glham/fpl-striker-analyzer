@@ -3706,3 +3706,922 @@ event,pid,name,team,opp,pos,mins,bcm,g,touches,xa,bcc,kp,a,home
 16363664,1142703,Nico O'Reilly,Manchester City,Arsenal,D,23,0,0,17,0.00398139,0,0,0,False
 16363664,859765,Phil Foden,Manchester City,Arsenal,M,23,0,0,13,0.0989876,0,2,0,False
 16363664,136710,Mateo Kovačić,Manchester City,Arsenal,M,13,0,0,4,0.0381741,0,1,0,False
+16363682,1005800,Carl Rushworth,Coventry City,Ipswich Town,G,90,0,0,60,0.00114923,0,1,0,True
+16363682,948723,Milan van Ewijk,Coventry City,Ipswich Town,D,90,0,0,55,0.00997495,0,0,0,True
+16363682,1033352,Bobby Thomas,Coventry City,Ipswich Town,D,90,0,0,55,0.00210479,0,1,0,True
+16363682,855864,Ethan Pinnock,Coventry City,Ipswich Town,D,90,1,0,51,0.0223789,0,0,0,True
+16363682,1402791,Stephen Mfuni,Coventry City,Ipswich Town,D,90,0,0,63,0.339877,2,2,0,True
+16363682,837011,Victor Torp,Coventry City,Ipswich Town,M,77,0,0,53,0.283172,1,2,0,True
+16363682,340713,Matt Grimes,Coventry City,Ipswich Town,M,85,0,0,62,0.0326779,0,0,0,True
+16363682,978927,Tatsuhiro Sakamoto,Coventry City,Ipswich Town,M,90,0,0,45,0.222637,1,1,0,True
+16363682,979565,Jack Rudoni,Coventry City,Ipswich Town,M,89,0,0,68,0.104318,1,8,1,True
+16363682,911851,Yann Gboho,Coventry City,Ipswich Town,M,77,1,0,41,0.0504801,0,2,0,True
+16363682,846061,Brandon Thomas-Asante,Coventry City,Ipswich Town,F,90,2,2,23,0.000719,0,0,0,True
+16363682,861315,Ephron Mason-Clark,Coventry City,Ipswich Town,M,13,0,0,10,0.0572259,0,2,0,True
+16363682,885864,Frank Onyeka,Coventry City,Ipswich Town,M,13,0,0,13,0.00155751,0,0,0,True
+16363682,837495,Gustavo Hamer,Coventry City,Ipswich Town,M,10,0,0,6,0.00046616,0,0,0,True
+16363682,1514916,Sidiki Cherif,Coventry City,Ipswich Town,F,1,0,0,1,0.0,0,0,0,True
+16363682,198038,Christian Walton,Ipswich Town,Coventry City,G,90,0,0,55,0.00409938,0,0,0,False
+16363682,1930811,Abdoul Ouattara,Ipswich Town,Coventry City,D,85,0,0,71,0.0122129,0,0,0,False
+16363682,856719,Dara O'Shea,Ipswich Town,Coventry City,D,90,0,0,74,0.0029487,0,0,0,False
+16363682,825719,Issa Diop,Ipswich Town,Coventry City,D,90,0,0,56,0.00198418,0,0,0,False
+16363682,963493,Leif Davis,Ipswich Town,Coventry City,D,90,0,0,48,0.0113848,0,0,0,False
+16363682,371222,Saša Lukić,Ipswich Town,Coventry City,M,86,0,0,55,0.0194449,0,1,0,False
+16363682,822600,Exequiel Palacios,Ipswich Town,Coventry City,M,85,0,0,75,0.0659267,0,3,0,False
+16363682,1103589,Abdul Fatawu Issahaku,Ipswich Town,Coventry City,M,90,0,0,64,0.129445,0,1,0,False
+16363682,973556,Julio Enciso,Ipswich Town,Coventry City,M,90,0,0,61,0.265735,1,2,0,False
+16363682,1014461,Jaden Philogene-Bidace,Ipswich Town,Coventry City,M,58,0,0,30,0.0576403,0,3,0,False
+16363682,1128844,Emersonn,Ipswich Town,Coventry City,F,71,1,0,24,0.0583881,0,1,0,False
+16363682,921005,Jack Clarke,Ipswich Town,Coventry City,F,32,0,0,20,0.0707713,0,1,0,False
+16363682,875137,Zian Flemming,Ipswich Town,Coventry City,F,19,0,0,5,1.314e-05,0,0,0,False
+16363682,855845,Florentino Luís,Ipswich Town,Coventry City,M,10,0,0,7,0.00238927,0,0,0,False
+16363682,190867,Chuba Akpom,Ipswich Town,Coventry City,F,10,0,0,3,0.00053856,0,0,0,False
+16363682,856495,Azor Matusiwa,Ipswich Town,Coventry City,M,9,0,0,9,0.00089415,0,0,0,False
+16363680,158263,Emiliano Martínez,Chelsea,Crystal Palace,G,90,0,0,37,0.00689703,0,0,0,True
+16363680,996958,Malo Gusto,Chelsea,Crystal Palace,D,62,0,0,51,0.00546463,0,0,0,True
+16363680,987650,Moisés Caicedo,Chelsea,Crystal Palace,D,90,0,0,133,0.326943,0,0,0,True
+16363680,996911,Levi Colwill,Chelsea,Crystal Palace,D,90,1,1,117,0.0180892,0,0,0,True
+16363680,1010421,Pep Chavarría,Chelsea,Crystal Palace,D,84,0,0,98,0.024406,0,1,0,True
+16363680,42694,Jordan Henderson,Chelsea,Crystal Palace,M,62,0,0,56,0.0209447,0,0,0,True
+16363680,1069488,Roméo Lavia,Chelsea,Crystal Palace,M,76,0,0,76,0.0303782,0,0,0,True
+16363680,982780,Cole Palmer,Chelsea,Crystal Palace,M,90,0,0,64,0.429482,1,4,0,True
+16363680,948261,Morgan Rogers,Chelsea,Crystal Palace,M,90,1,0,80,0.222435,0,5,0,True
+16363680,879349,Pedro Neto,Chelsea,Crystal Palace,M,90,0,0,94,0.371885,3,4,0,True
+16363680,1048333,Emmanuel Emegha,Chelsea,Crystal Palace,F,90,2,0,23,0.00320881,0,2,0,True
+16363680,1403050,Josh Acheampong,Chelsea,Crystal Palace,D,28,0,0,33,0.00840828,1,1,1,True
+16363680,1597265,Estêvão,Chelsea,Crystal Palace,F,28,0,1,37,0.104319,0,1,0,True
+16363680,33902,Danny Welbeck,Chelsea,Crystal Palace,F,14,0,0,3,0.0,0,0,0,True
+16363680,1127057,Valentín Barco,Chelsea,Crystal Palace,M,14,0,0,15,0.115982,0,2,1,True
+16363680,788134,Dean Henderson,Crystal Palace,Chelsea,G,90,0,0,46,0.0012022,0,0,0,False
+16363680,355796,Jefferson Lerma,Crystal Palace,Chelsea,D,90,0,0,44,0.00385247,0,0,0,False
+16363680,931844,Chris Richards,Crystal Palace,Chelsea,D,90,0,0,53,0.00044439,0,0,0,False
+16363680,1471671,Jaydee Canvot,Crystal Palace,Chelsea,D,90,0,0,47,0.00142179,0,0,0,False
+16363680,1403362,Anan Khalaili,Crystal Palace,Chelsea,M,90,0,0,47,0.0206124,0,1,0,False
+16363680,1109771,Adam Wharton,Crystal Palace,Chelsea,M,90,0,0,35,0.00480579,0,0,0,False
+16363680,794338,Daichi Kamada,Crystal Palace,Chelsea,M,90,0,0,56,0.0088219,0,0,0,False
+16363680,988275,Tyrick Mitchell,Crystal Palace,Chelsea,M,50,0,0,21,0.00878786,0,0,0,False
+16363680,935543,Dwight McNeil,Crystal Palace,Chelsea,F,86,1,0,28,0.0108247,0,0,0,False
+16363680,984624,Yéremy Pino,Crystal Palace,Chelsea,F,69,0,0,33,0.292215,1,2,0,False
+16363680,848276,Jean-Philippe Mateta,Crystal Palace,Chelsea,F,69,0,1,12,0.00058131,0,0,0,False
+16363680,802695,Ben Chilwell,Crystal Palace,Chelsea,D,40,0,0,16,0.00114824,0,0,0,False
+16363680,959805,Quinten Timber,Crystal Palace,Chelsea,M,21,0,0,14,0.00730857,0,1,0,False
+16363680,876599,Jørgen Strand Larsen,Crystal Palace,Chelsea,F,21,0,0,13,0.0001335,0,0,0,False
+16363680,193554,Will Hughes,Crystal Palace,Chelsea,M,12,0,0,4,0.00378913,0,1,0,False
+16363685,953414,Konstantinos Tzolakis,Hull City,Nottingham Forest,G,90,0,0,48,0.00390679,0,1,0,True
+16363685,827587,Lewie Coyle,Hull City,Nottingham Forest,D,76,0,0,36,0.00772975,0,0,0,True
+16363685,1646783,Lucas Herrington,Hull City,Nottingham Forest,D,90,0,0,55,0.00715587,0,0,0,True
+16363685,307274,Semi Ajayi,Hull City,Nottingham Forest,D,90,0,0,54,0.00140409,1,1,0,True
+16363685,1458073,Nobel Mendy,Hull City,Nottingham Forest,D,90,0,0,68,0.00319368,0,0,0,True
+16363685,1383695,Elliot Stroud,Hull City,Nottingham Forest,D,45,0,0,25,0.00800105,0,0,0,True
+16363685,1125839,Mohamed Belloumi,Hull City,Nottingham Forest,M,76,1,0,49,0.0501287,0,1,0,True
+16363685,140479,Matt Crooks,Hull City,Nottingham Forest,M,70,0,0,34,0.0236048,0,3,0,True
+16363685,864474,Regan Slater,Hull City,Nottingham Forest,M,90,0,0,50,0.0748631,0,0,0,True
+16363685,911039,Sorba Thomas,Hull City,Nottingham Forest,M,90,1,0,42,0.221286,1,3,0,True
+16363685,367228,Oliver McBurnie,Hull City,Nottingham Forest,F,90,0,1,36,0.0935912,0,1,0,True
+16363685,931304,Ryan Giles,Hull City,Nottingham Forest,D,45,0,0,25,0.0189417,0,1,0,True
+16363685,1012657,Lucas Gourna-Douath,Hull City,Nottingham Forest,M,20,0,0,10,0.00075534,0,1,0,True
+16363685,1087514,Brooke Norton-Cuffy,Hull City,Nottingham Forest,D,14,0,0,14,0.00111738,0,0,0,True
+16363685,1063235,Mohamed Ali Cho,Hull City,Nottingham Forest,F,14,0,0,8,0.00360343,0,0,0,True
+16363685,78152,Matz Sels,Nottingham Forest,Hull City,G,90,0,0,51,0.00117345,0,0,0,False
+16363685,1170722,Jair,Nottingham Forest,Hull City,D,90,0,0,89,0.0135372,0,0,0,False
+16363685,1394342,Ousmane Diomande,Nottingham Forest,Hull City,D,90,0,0,66,0.00387235,0,0,0,False
+16363685,1199282,Murillo,Nottingham Forest,Hull City,D,90,0,0,89,0.0338909,0,0,0,False
+16363685,870360,Daniel Muñoz,Nottingham Forest,Hull City,M,90,0,0,106,0.0924265,0,1,0,False
+16363685,846252,Ryan Yates,Nottingham Forest,Hull City,M,82,0,1,86,0.0152729,0,2,0,False
+16363685,791079,Xaver Schlager,Nottingham Forest,Hull City,M,90,0,0,70,0.0149011,0,0,0,False
+16363685,927356,Neco Williams,Nottingham Forest,Hull City,M,90,0,0,58,0.013446,0,0,0,False
+16363685,981619,Igor Jesus,Nottingham Forest,Hull City,F,73,0,0,58,0.00928341,0,1,0,False
+16363685,865912,Morgan Gibbs-White,Nottingham Forest,Hull City,F,90,1,0,68,0.236247,1,4,1,False
+16363685,997087,Liam Delap,Nottingham Forest,Hull City,F,60,0,0,27,0.0052639,0,1,0,False
+16363685,50480,Chris Wood,Nottingham Forest,Hull City,F,30,1,0,12,0.00052782,0,0,0,False
+16363685,954061,Arnaud Kalimuendo,Nottingham Forest,Hull City,F,17,0,0,11,0.00237049,0,0,0,False
+16363685,843754,Ibrahim Sangaré,Nottingham Forest,Hull City,M,8,0,0,14,0.00501447,0,0,0,False
+16363687,243609,Alisson,Liverpool FC,Sunderland,G,90,0,0,29,0.00062118,0,0,0,True
+16363687,925097,Ronald Araújo,Liverpool FC,Sunderland,D,85,0,0,66,0.0188748,0,0,0,True
+16363687,1445625,Jérémy Jacquet,Liverpool FC,Sunderland,D,90,1,0,96,0.0264328,0,1,0,True
+16363687,151545,Virgil van Dijk,Liverpool FC,Sunderland,D,90,0,0,91,0.064393,0,0,0,True
+16363687,786259,Kostas Tsimikas,Liverpool FC,Sunderland,D,63,0,0,51,0.0636992,0,0,0,True
+16363687,869856,Dominik Szoboszlai,Liverpool FC,Sunderland,M,90,0,0,96,0.3136,0,2,0,True
+16363687,1445945,Trey Nyoni,Liverpool FC,Sunderland,M,63,0,0,59,0.0648079,0,1,0,True
+16363687,1145642,Víctor Muñoz,Liverpool FC,Sunderland,M,78,0,0,44,0.0798002,1,2,1,True
+16363687,1019322,Florian Wirtz,Liverpool FC,Sunderland,M,90,0,1,87,0.191018,0,5,0,True
+16363687,1881902,Rio Ngumoha,Liverpool FC,Sunderland,M,63,0,0,47,0.569593,1,2,0,True
+16363687,823941,Alexander Isak,Liverpool FC,Sunderland,F,90,1,0,11,0.0014365,0,0,0,True
+16363687,1097425,Miloš Kerkez,Liverpool FC,Sunderland,D,27,0,0,51,0.0353801,0,1,0,True
+16363687,895324,Alexis Mac Allister,Liverpool FC,Sunderland,M,27,0,0,41,0.019056,0,1,0,True
+16363687,996952,Bradley Barcola,Liverpool FC,Sunderland,F,27,0,1,29,0.0379643,0,2,0,True
+16363687,1403111,Lewis Koumas,Liverpool FC,Sunderland,F,12,1,0,5,0.00014094,0,0,0,True
+16363687,970361,Jeremie Frimpong,Liverpool FC,Sunderland,D,14,0,0,6,0.00093311,0,0,0,True
+16363687,1012928,Robin Roefs,Sunderland,Liverpool FC,G,90,0,0,52,0.00054451,0,0,0,False
+16363687,780014,Nordi Mukiele,Sunderland,Liverpool FC,D,89,0,0,65,0.0870711,0,1,0,False
+16363687,794953,Kevin Danso,Sunderland,Liverpool FC,D,90,0,0,47,0.00966014,0,1,0,False
+16363687,365812,Luke O'Nien,Sunderland,Liverpool FC,D,90,0,0,27,0.0006049,0,0,0,False
+16363687,831424,Reinildo Mandava,Sunderland,Liverpool FC,D,90,0,0,50,0.00272695,0,0,0,False
+16363687,2137673,Jules Ahoka,Sunderland,Liverpool FC,M,90,0,0,53,0.202855,0,1,0,False
+16363687,1171539,Noah Sadiki,Sunderland,Liverpool FC,M,90,0,0,46,0.021105,0,2,0,False
+16363687,989034,Trai Hume,Sunderland,Liverpool FC,M,90,0,0,33,0.110627,1,2,1,False
+16363687,1394089,Chris Rigg,Sunderland,Liverpool FC,M,90,0,0,37,0.19583,0,1,0,False
+16363687,1142675,Chemsdine Talbi,Sunderland,Liverpool FC,M,74,0,0,31,0.0698373,0,1,0,False
+16363687,877980,Wilson Isidor,Sunderland,Liverpool FC,F,90,0,1,35,0.0286596,0,0,0,False
+16363687,1116571,Nilson Angulo,Sunderland,Liverpool FC,F,16,0,0,10,0.00026001,0,0,0,False
+16363687,1894003,Dayann Methalie,Sunderland,Liverpool FC,D,9,0,0,6,0.00054457,0,0,0,False
+16363689,824509,Gianluigi Donnarumma,Manchester City,Leeds United,G,90,0,0,36,0.00086652,0,0,0,True
+16363689,945122,Matheus Nunes,Manchester City,Leeds United,D,90,0,0,73,0.00698072,0,1,0,True
+16363689,877994,Marc Guéhi,Manchester City,Leeds United,D,90,0,0,70,0.00283709,0,0,0,True
+16363689,1194333,Abdukodir Khusanov,Manchester City,Leeds United,D,90,0,0,65,0.00224486,0,0,0,True
+16363689,964994,Joško Gvardiol,Manchester City,Leeds United,D,90,0,0,97,0.0256519,0,0,0,True
+16363689,994546,Elliot Anderson,Manchester City,Leeds United,M,75,0,0,81,0.0254489,0,0,0,True
+16363689,1564180,Ayyoub Bouaddi,Manchester City,Leeds United,M,90,0,0,56,0.0109141,0,0,0,True
+16363689,914309,Iliman Ndiaye,Manchester City,Leeds United,M,62,0,0,52,0.0279049,1,1,1,True
+16363689,974505,Enzo Fernández,Manchester City,Leeds United,M,82,0,1,54,0.0601296,0,2,0,True
+16363689,934386,Jérémy Doku,Manchester City,Leeds United,M,82,0,0,56,0.291102,1,1,1,True
+16363689,839956,Erling Haaland,Manchester City,Leeds United,F,90,0,1,31,0.00660543,0,1,0,True
+16363689,934354,Antoine Semenyo,Manchester City,Leeds United,F,28,0,0,22,0.0178907,0,0,0,True
+16363689,136710,Mateo Kovačić,Manchester City,Leeds United,M,15,0,0,19,0.0083616,0,0,0,True
+16363689,1142703,Nico O'Reilly,Manchester City,Leeds United,D,8,0,0,15,0.00115715,0,1,0,True
+16363689,1835889,Allan,Manchester City,Leeds United,F,8,0,0,5,0.00010673,0,0,0,True
+16363689,980643,James Trafford,Leeds United,Manchester City,G,90,0,0,50,0.00114394,0,0,0,False
+16363689,828640,Joe Rodon,Leeds United,Manchester City,D,90,0,0,54,0.00366408,0,0,0,False
+16363689,282229,Nico Elvedi,Leeds United,Manchester City,D,78,0,0,45,0.0036484,0,0,0,False
+16363689,1118177,Tarik Muharemović,Leeds United,Manchester City,D,90,1,0,86,0.00613206,0,0,0,False
+16363689,827681,James Justin,Leeds United,Manchester City,M,45,0,0,23,0.0207592,0,0,0,False
+16363689,847097,Ethan Ampadu,Leeds United,Manchester City,M,90,0,0,86,0.0250727,0,1,0,False
+16363689,871886,Ao Tanaka,Leeds United,Manchester City,M,45,0,0,42,0.00805941,0,0,0,False
+16363689,906075,Melvin Bard,Leeds United,Manchester City,M,90,0,0,76,0.0441948,0,0,0,False
+16363689,866191,Sean Longstaff,Leeds United,Manchester City,F,45,0,0,19,0.002564,0,0,0,False
+16363689,865523,Noah Okafor,Leeds United,Manchester City,F,70,0,0,36,0.0133921,0,1,0,False
+16363689,372344,Dominic Calvert-Lewin,Leeds United,Manchester City,F,90,0,0,29,0.00321025,0,0,0,False
+16363689,889861,Anton Stach,Leeds United,Manchester City,M,45,0,0,43,0.0367376,1,1,0,False
+16363689,828639,Daniel James,Leeds United,Manchester City,F,45,0,0,38,0.0124075,0,0,0,False
+16363689,355528,Harry Wilson,Leeds United,Manchester City,F,45,0,0,22,0.0126404,0,1,0,False
+16363689,803185,Lukas Nmecha,Leeds United,Manchester City,F,20,0,0,15,0.00038048,0,0,0,False
+16363689,973431,Brenden Aaronson,Leeds United,Manchester City,M,12,0,0,9,0.00044446,0,0,0,False
+16363676,905351,Zion Suzuki,Aston Villa,Everton,G,90,0,0,48,0.00127715,0,0,0,True
+16363676,833956,Matty Cash,Aston Villa,Everton,D,90,0,0,68,0.0183269,0,0,0,True
+16363676,143334,Victor Lindelöf,Aston Villa,Everton,D,90,0,0,68,0.00808674,0,0,0,True
+16363676,864169,Pau Torres,Aston Villa,Everton,D,90,0,0,69,0.0112719,0,0,0,True
+16363676,976263,Ian Maatsen,Aston Villa,Everton,D,90,0,0,81,0.0329511,0,0,0,True
+16363676,826204,Boubacar Kamara,Aston Villa,Everton,M,45,0,0,31,0.014896,0,0,0,True
+16363676,1015267,João Gomes,Aston Villa,Everton,M,74,0,1,63,0.0343282,0,0,0,True
+16363676,1631879,Alysson,Aston Villa,Everton,M,45,0,0,24,0.0362499,0,2,0,True
+16363676,250223,John McGinn,Aston Villa,Everton,M,90,0,0,52,0.124778,0,2,0,True
+16363676,1518931,Johan Manzambi,Aston Villa,Everton,M,85,1,0,33,0.0429148,0,1,0,True
+16363676,1085381,Nicolas Jackson,Aston Villa,Everton,F,74,0,0,22,0.00942825,0,1,0,True
+16363676,980637,Taylor Harwood-Bellis,Aston Villa,Everton,D,45,0,0,38,0.0173085,0,1,0,True
+16363676,783126,Emiliano Buendía,Aston Villa,Everton,M,45,0,0,51,0.46146,1,2,1,True
+16363676,184661,Leon Goretzka,Aston Villa,Everton,M,16,0,0,11,0.00125824,0,0,0,True
+16363676,2070311,Brian Madjo,Aston Villa,Everton,F,16,0,1,8,0.00140151,0,0,0,True
+16363676,1590918,Ibrahim Mbaye,Aston Villa,Everton,F,11,0,0,2,0.0,0,0,0,True
+16363676,138530,Jordan Pickford,Everton,Aston Villa,G,90,0,0,48,0.00274913,0,0,0,False
+16363676,352768,Ainsley Maitland-Niles,Everton,Aston Villa,D,67,0,0,32,0.00542352,0,1,0,False
+16363676,998253,Jake O'Brien,Everton,Aston Villa,D,82,0,1,44,0.00213272,0,0,0,False
+16363676,979563,Jarrad Branthwaite,Everton,Aston Villa,D,90,1,0,56,0.00552857,1,3,0,False
+16363676,876643,Vitaliy Mykolenko,Everton,Aston Villa,D,90,0,0,68,0.144972,0,1,0,False
+16363676,1008471,Hayden Hackney,Everton,Aston Villa,M,67,0,0,33,0.0301251,0,0,0,False
+16363676,927361,James Garner,Everton,Aston Villa,M,90,0,0,64,0.414884,1,1,0,False
+16363676,1064082,Merlin Röhl,Everton,Aston Villa,M,87,0,0,34,0.00882465,0,0,0,False
+16363676,861970,Kiernan Dewsbury-Hall,Everton,Aston Villa,M,90,0,0,69,0.0347124,0,1,0,False
+16363676,189061,Jack Grealish,Everton,Aston Villa,M,90,0,0,61,0.506257,1,3,0,False
+16363676,1395746,Thierno Barry,Everton,Aston Villa,F,82,2,0,18,0.00018389,1,1,1,False
+16363676,110846,Michael Keane,Everton,Aston Villa,D,23,0,0,14,0.00571078,0,0,0,False
+16363676,1627560,Harrison Armstrong,Everton,Aston Villa,M,23,0,0,21,0.00431043,0,0,0,False
+16363676,1017392,Carlos Alcaraz,Everton,Aston Villa,M,8,0,0,5,0.00101883,0,0,0,False
+16363676,1085180,Brennan Johnson,Everton,Aston Villa,F,8,0,0,3,0.00163941,0,0,0,False
+16363676,1403061,Tyrique George,Everton,Aston Villa,F,9,0,0,4,0.00154356,0,0,0,False
+16363678,882604,Đorđe Petrović,Bournemouth,Brighton & Hove Albion,G,90,0,0,53,0.000446,0,0,0,True
+16363678,44566,Adam Smith,Bournemouth,Brighton & Hove Albion,D,90,0,0,58,0.0281394,0,2,0,True
+16363678,1156586,James Hill,Bournemouth,Brighton & Hove Albion,D,90,0,0,69,0.0157586,0,0,0,True
+16363678,1006069,António Silva,Bournemouth,Brighton & Hove Albion,D,90,0,0,73,0.0541962,0,0,0,True
+16363678,999028,Adrien Truffert,Bournemouth,Brighton & Hove Albion,D,90,0,0,84,0.0326665,1,1,0,True
+16363678,800419,Tyler Adams,Bournemouth,Brighton & Hove Albion,M,90,0,0,66,0.0107237,0,0,0,True
+16363678,1104986,Alex Scott,Bournemouth,Brighton & Hove Albion,M,68,0,0,44,0.0792689,0,2,0,True
+16363678,1464966,Rayan,Bournemouth,Brighton & Hove Albion,M,79,0,0,40,0.11875,0,1,0,True
+16363678,1426228,Eli Junior Kroupi,Bournemouth,Brighton & Hove Albion,M,62,3,0,26,0.047951,0,0,0,True
+16363678,991478,Amine Adli,Bournemouth,Brighton & Hove Albion,M,68,0,0,37,0.358444,2,3,0,True
+16363678,998490,Evanilson,Bournemouth,Brighton & Hove Albion,F,79,0,0,35,0.0307856,0,0,0,True
+16363678,895576,Marcus Tavernier,Bournemouth,Brighton & Hove Albion,M,28,0,0,12,0.119485,0,1,0,True
+16363678,855731,David Brooks,Bournemouth,Brighton & Hove Albion,M,22,1,0,19,0.137254,0,1,0,True
+16363678,322391,Ryan Christie,Bournemouth,Brighton & Hove Albion,M,22,0,0,24,0.0161478,0,0,0,True
+16363678,1154861,Ben Gannon-Doak,Bournemouth,Brighton & Hove Albion,F,11,0,0,3,4.09e-06,0,0,0,True
+16363678,1154587,Álvaro Rodriguez,Bournemouth,Brighton & Hove Albion,F,11,0,0,5,0.00011895,0,0,0,True
+16363678,994363,Bart Verbruggen,Brighton & Hove Albion,Bournemouth,G,90,0,0,45,0.00516381,0,0,0,False
+16363678,988333,Costinha,Brighton & Hove Albion,Bournemouth,D,90,0,0,48,0.0065087,0,0,0,False
+16363678,1405212,Luka Vušković,Brighton & Hove Albion,Bournemouth,D,90,1,0,60,0.114653,0,0,0,False
+16363678,836675,Pascal Struijk,Brighton & Hove Albion,Bournemouth,D,90,0,0,73,0.0124139,0,0,0,False
+16363678,825844,Ferdi Kadıoğlu,Brighton & Hove Albion,Bournemouth,D,90,0,0,77,0.133783,0,2,0,False
+16363678,1464641,Chema Andrés,Brighton & Hove Albion,Bournemouth,M,90,0,0,52,0.0879993,0,1,0,False
+16363678,48480,Pascal Groß,Brighton & Hove Albion,Bournemouth,M,90,0,0,99,0.353279,0,2,0,False
+16363678,1065588,Diego Gómez,Brighton & Hove Albion,Bournemouth,M,79,0,0,44,0.122807,0,3,0,False
+16363678,1142315,Jack Hinshelwood,Brighton & Hove Albion,Bournemouth,M,80,0,0,30,0.0162266,0,2,0,False
+16363678,997152,Maxim De Cuyper,Brighton & Hove Albion,Bournemouth,M,70,0,0,55,0.583644,1,1,0,False
+16363678,1416535,Charalampos Kostoulas,Brighton & Hove Albion,Bournemouth,F,63,1,0,45,0.0172438,0,0,0,False
+16363678,946695,Georginio Rutter,Brighton & Hove Albion,Bournemouth,F,27,0,0,15,0.00522116,0,0,0,False
+16363678,1049534,Jaouen Hadjam,Brighton & Hove Albion,Bournemouth,D,20,0,0,16,0.0482664,0,0,0,False
+16363678,1007093,Femi Azeez,Brighton & Hove Albion,Bournemouth,F,11,0,0,7,0.00048729,0,0,0,False
+16363678,1036269,Yasin Ayari,Brighton & Hove Albion,Bournemouth,M,10,0,0,7,0.00230857,0,0,0,False
+16363679,827362,Caoimhin Kelleher,Brentford,Arsenal,G,90,0,0,67,0.00270739,0,0,0,True
+16363679,1137431,Michael Kayode,Brentford,Arsenal,D,88,0,0,57,0.255673,0,1,0,True
+16363679,576384,Kristoffer Ajer,Brentford,Arsenal,D,90,0,0,46,0.00321643,0,0,0,True
+16363679,924378,Sepp van den Berg,Brentford,Arsenal,D,90,0,0,64,0.00500005,0,0,0,True
+16363679,972421,Keane Lewis-Potter,Brentford,Arsenal,D,79,0,0,53,0.202668,0,2,0,True
+16363679,1020680,Jaidon Anthony,Brentford,Arsenal,M,79,0,0,43,0.0338995,1,2,0,True
+16363679,1064697,Mamadou Sangare,Brentford,Arsenal,M,65,0,0,43,0.0148763,0,0,0,True
+16363679,814873,Vitaly Janelt,Brentford,Arsenal,M,90,0,0,51,0.00725155,0,0,0,True
+16363679,907072,Mikkel Damsgaard,Brentford,Arsenal,M,90,0,0,72,0.0217134,0,0,0,True
+16363679,1106451,Dango Ouattara,Brentford,Arsenal,F,90,1,1,44,0.100181,0,4,0,True
+16363679,1006387,Kevin Schade,Brentford,Arsenal,F,90,1,0,27,0.42466,1,2,0,True
+16363679,1031258,Yehor Yarmoliuk,Brentford,Arsenal,M,25,0,0,29,0.0043128,0,0,0,True
+16363679,1471764,El Hadji Malick Diouf,Brentford,Arsenal,D,11,0,0,9,0.00083408,0,0,0,True
+16363679,799251,Mathias Jensen,Brentford,Arsenal,M,11,0,0,10,0.00706287,0,0,0,True
+16363679,991604,Fabio Carvalho,Brentford,Arsenal,M,2,0,0,3,0.142164,0,1,1,True
+16363679,581310,David Raya,Arsenal,Brentford,G,90,0,0,50,0.00101943,0,0,0,False
+16363679,846036,Ben White,Arsenal,Brentford,D,61,0,0,46,0.442142,1,1,0,False
+16363679,941168,William Saliba,Arsenal,Brentford,D,90,0,0,75,0.00497523,0,0,0,False
+16363679,869792,Gabriel Magalhães,Arsenal,Brentford,D,90,1,0,56,0.00735874,0,1,0,False
+16363679,1002837,Piero Hincapié,Arsenal,Brentford,D,90,0,0,56,0.0933688,0,1,0,False
+16363679,866469,Bruno Guimarães,Arsenal,Brentford,M,61,0,0,51,0.0619081,0,2,0,False
+16363679,592010,Mikel Merino,Arsenal,Brentford,M,79,1,0,48,0.0417618,0,0,0,False
+16363679,966547,Noni Madueke,Arsenal,Brentford,M,79,0,0,48,0.116588,0,1,0,False
+16363679,547410,Martin Ødegaard,Arsenal,Brentford,M,90,0,0,68,0.399831,0,4,0,False
+16363679,864921,Eberechi Eze,Arsenal,Brentford,M,90,2,1,45,0.0573011,0,0,0,False
+16363679,804508,Viktor Gyökeres,Arsenal,Brentford,F,85,0,0,30,0.637464,2,3,0,False
+16363679,958959,Jurriën Timber,Arsenal,Brentford,D,29,0,0,13,0.00885505,0,0,0,False
+16363679,856714,Declan Rice,Arsenal,Brentford,M,29,0,0,26,0.0427871,0,0,0,False
+16363679,1423711,Myles Lewis-Skelly,Arsenal,Brentford,D,11,0,0,6,0.00060084,0,0,0,False
+16363679,1031259,Christos Tzolis,Arsenal,Brentford,F,11,0,0,5,0.00635617,0,0,0,False
+16363679,836705,Kai Havertz,Arsenal,Brentford,F,10,0,0,8,0.00760265,0,0,0,False
+16363691,963744,Lukáš Horníček,Newcastle United,Manchester United,G,90,0,0,36,0.0013387,0,0,0,True
+16363691,1102791,Amar Dedić,Newcastle United,Manchester United,D,90,0,0,49,0.00472634,0,0,0,True
+16363691,1014286,Malick Thiaw,Newcastle United,Manchester United,D,90,1,0,51,0.522225,1,1,1,True
+16363691,99090,Dan Burn,Newcastle United,Manchester United,D,90,0,0,51,0.101567,1,1,0,True
+16363691,1136730,Lewis Hall,Newcastle United,Manchester United,D,89,0,0,66,0.181038,0,0,0,True
+16363691,1400650,Lewis Miley,Newcastle United,Manchester United,M,90,0,0,56,0.0208522,0,1,0,True
+16363691,975937,Jacob Ramsey,Newcastle United,Manchester United,M,65,0,0,54,0.0423789,0,1,0,True
+16363691,979232,Anthony Elanga,Newcastle United,Manchester United,M,89,0,0,32,0.120675,1,2,1,True
+16363691,888550,Joe Willock,Newcastle United,Manchester United,M,66,1,0,36,0.0101851,0,0,0,True
+16363691,855647,Harvey Barnes,Newcastle United,Manchester United,M,90,0,2,48,0.121841,1,2,0,True
+16363691,1122603,William Osula,Newcastle United,Manchester United,F,66,0,0,16,0.0018639,0,0,0,True
+16363691,954056,Nico González,Newcastle United,Manchester United,M,25,0,0,15,0.00108993,0,0,0,True
+16363691,372336,Jacob Murphy,Newcastle United,Manchester United,M,24,0,0,17,0.0369862,0,1,0,True
+16363691,805123,Yoane Wissa,Newcastle United,Manchester United,F,24,0,0,16,0.00455418,0,0,0,True
+16363691,980634,Tino Livramento,Newcastle United,Manchester United,D,1,0,0,2,0.00048421,0,0,0,True
+16363691,1868591,Aladji Bamba,Newcastle United,Manchester United,M,1,0,0,4,0.0,0,0,0,True
+16363691,964753,Senne Lammens,Manchester United,Newcastle United,G,90,0,0,45,0.00094382,0,0,0,False
+16363691,1153315,Leny Yoro,Manchester United,Newcastle United,D,90,0,0,105,0.0919207,0,3,0,False
+16363691,803031,Matthijs de Ligt,Manchester United,Newcastle United,D,81,0,0,65,0.0604734,0,1,0,False
+16363691,859999,Lisandro Martínez,Manchester United,Newcastle United,D,75,0,0,48,0.0199461,0,0,0,False
+16363691,190839,Luke Shaw,Manchester United,Newcastle United,D,90,0,1,50,0.0182899,0,0,0,False
+16363691,331737,Youri Tielemans,Manchester United,Newcastle United,M,75,0,0,66,0.0184517,0,1,0,False
+16363691,1142175,Kobbie Mainoo,Manchester United,Newcastle United,M,90,0,0,82,0.0218176,0,1,0,False
+16363691,971037,Amad Diallo,Manchester United,Newcastle United,M,61,0,0,38,0.00822931,0,1,0,False
+16363691,288205,Bruno Fernandes,Manchester United,Newcastle United,M,90,0,0,72,0.0447016,0,1,0,False
+16363691,1397168,Patrick Dorgu,Manchester United,Newcastle United,M,45,0,0,27,0.00780735,0,0,0,False
+16363691,917007,Joshua Zirkzee,Manchester United,Newcastle United,F,90,0,0,57,0.352705,1,3,0,False
+16363691,927083,Bryan Mbeumo,Manchester United,Newcastle United,F,45,1,0,22,0.331791,1,1,1,False
+16363691,886363,Matheus Cunha,Manchester United,Newcastle United,F,29,0,0,17,0.00660642,0,0,0,False
+16363691,843200,Diogo Dalot,Manchester United,Newcastle United,D,15,0,0,16,0.00587079,0,0,0,False
+16363691,1105779,Andrey Santos,Manchester United,Newcastle United,M,15,0,0,7,0.00065886,0,0,0,False
+16363691,1445799,Ayden Heaven,Manchester United,Newcastle United,D,9,0,0,6,0.00058158,0,0,0,False
+16363693,1031251,Antonín Kinský,Tottenham Hotspur,Fulham,G,90,0,0,41,0.00089482,0,0,0,True
+16363693,1142335,Archie Gray,Tottenham Hotspur,Fulham,D,90,0,0,73,0.0110278,0,1,0,True
+16363693,962012,Jan Paul van Hecke,Tottenham Hotspur,Fulham,D,45,0,0,61,0.0142815,0,1,0,True
+16363693,998247,Micky van de Ven,Tottenham Hotspur,Fulham,D,90,0,0,108,0.0208476,0,1,0,True
+16363693,983572,Destiny Udogie,Tottenham Hotspur,Fulham,D,73,0,0,50,0.0825957,0,1,0,True
+16363693,892673,Sandro Tonali,Tottenham Hotspur,Fulham,M,90,0,0,65,0.0211175,0,0,0,True
+16363693,1142562,Mateus Fernandes,Tottenham Hotspur,Fulham,M,90,0,0,86,0.0475754,0,1,0,True
+16363693,904970,Conor Gallagher,Tottenham Hotspur,Fulham,M,45,0,0,35,0.028101,0,0,0,True
+16363693,913654,Pedro Porro,Tottenham Hotspur,Fulham,F,45,0,0,27,0.0527113,0,1,0,True
+16363693,873554,Omar Marmoush,Tottenham Hotspur,Fulham,F,84,0,0,27,0.00571497,0,2,1,True
+16363693,1471591,Luca Williams-Barnett,Tottenham Hotspur,Fulham,F,90,0,0,37,0.0253447,0,0,0,True
+16363693,830659,Marcos Senesi,Tottenham Hotspur,Fulham,D,45,0,0,66,0.0341702,0,0,0,True
+16363693,1391251,Lucas Bergvall,Tottenham Hotspur,Fulham,M,45,0,1,28,0.00624154,0,0,0,True
+16363693,905163,Mohammed Kudus,Tottenham Hotspur,Fulham,M,45,0,0,38,0.0140669,0,2,0,True
+16363693,262911,Andy Robertson,Tottenham Hotspur,Fulham,D,17,0,0,18,0.00404936,0,0,0,True
+16363693,928124,Dejan Kulusevski,Tottenham Hotspur,Fulham,M,11,0,0,2,0.0,0,0,0,True
+16363693,103335,Bernd Leno,Fulham,Tottenham Hotspur,G,90,0,0,49,0.00116285,0,0,0,False
+16363693,190877,Kenny Tete,Fulham,Tottenham Hotspur,D,90,0,0,63,0.0122928,0,0,0,False
+16363693,988672,David Affengruber,Fulham,Tottenham Hotspur,D,90,0,0,55,0.00420318,0,0,0,False
+16363693,861972,Calvin Bassey,Fulham,Tottenham Hotspur,D,90,0,0,68,0.00961686,0,0,0,False
+16363693,803174,Antonee Robinson,Fulham,Tottenham Hotspur,D,90,0,0,68,0.100549,1,1,1,False
+16363693,793167,Sander Berge,Fulham,Tottenham Hotspur,M,90,0,0,64,0.0181598,0,0,0,False
+16363693,1131449,Shea Charles,Fulham,Tottenham Hotspur,M,90,0,0,70,0.254319,1,5,0,False
+16363693,836698,Ryan Sessegnon,Fulham,Tottenham Hotspur,M,84,0,0,37,0.020391,1,1,0,False
+16363693,1546231,Josh King,Fulham,Tottenham Hotspur,M,71,1,0,30,0.0075609,0,0,0,False
+16363693,352770,Alex Iwobi,Fulham,Tottenham Hotspur,M,64,1,0,43,0.0132006,0,0,0,False
+16363693,1015256,Rodrigo Muniz,Fulham,Tottenham Hotspur,F,71,0,1,26,0.036479,0,0,0,False
+16363693,1402688,César Palacios,Fulham,Tottenham Hotspur,M,26,0,0,24,0.0184723,0,0,0,False
+16363693,1142211,Hugo Larsson,Fulham,Tottenham Hotspur,M,19,0,0,15,0.00838519,0,0,0,False
+16363693,1402716,Gonzalo García,Fulham,Tottenham Hotspur,F,19,0,0,11,0.0178816,0,1,0,False
+16363693,82566,Tom Cairney,Fulham,Tottenham Hotspur,M,11,0,0,16,0.0088698,0,0,0,False
+16363701,158263,Emiliano Martínez,Chelsea,Liverpool FC,G,90,0,0,45,0.00188997,0,0,0,True
+16363701,1397736,Marco Palestra,Chelsea,Liverpool FC,D,73,0,0,34,0.0104652,0,0,0,True
+16363701,1403050,Josh Acheampong,Chelsea,Liverpool FC,D,90,0,0,61,0.00582606,0,0,0,True
+16363701,996911,Levi Colwill,Chelsea,Liverpool FC,D,90,0,0,69,0.00807386,0,0,0,True
+16363701,1010421,Pep Chavarría,Chelsea,Liverpool FC,D,90,0,0,64,0.152581,0,0,0,True
+16363701,987650,Moisés Caicedo,Chelsea,Liverpool FC,M,90,0,1,93,0.198563,1,5,1,True
+16363701,1069488,Roméo Lavia,Chelsea,Liverpool FC,M,90,0,0,70,0.0131845,0,0,0,True
+16363701,982780,Cole Palmer,Chelsea,Liverpool FC,M,83,1,0,50,0.0886143,0,2,0,True
+16363701,948261,Morgan Rogers,Chelsea,Liverpool FC,M,90,0,0,81,0.245933,0,2,0,True
+16363701,879349,Pedro Neto,Chelsea,Liverpool FC,M,83,0,0,60,0.310404,0,2,1,True
+16363701,33902,Danny Welbeck,Chelsea,Liverpool FC,F,61,0,0,17,0.058931,0,1,0,True
+16363701,1048333,Emmanuel Emegha,Chelsea,Liverpool FC,F,29,2,1,8,1.438e-05,0,0,0,True
+16363701,996958,Malo Gusto,Chelsea,Liverpool FC,D,17,0,0,16,0.0850118,1,1,0,True
+16363701,1127057,Valentín Barco,Chelsea,Liverpool FC,M,13,0,0,7,0.00185876,0,0,0,True
+16363701,1597265,Estêvão,Chelsea,Liverpool FC,F,13,0,1,11,0.017145,0,0,0,True
+16363701,243609,Alisson,Liverpool FC,Chelsea,G,90,0,0,50,0.00444703,0,0,0,False
+16363701,925097,Ronald Araújo,Liverpool FC,Chelsea,D,83,0,0,61,0.0632532,0,1,0,False
+16363701,1445625,Jérémy Jacquet,Liverpool FC,Chelsea,D,90,0,0,56,0.00592376,0,0,0,False
+16363701,151545,Virgil van Dijk,Liverpool FC,Chelsea,D,90,0,0,70,0.00896439,0,1,0,False
+16363701,1097425,Miloš Kerkez,Liverpool FC,Chelsea,D,90,0,0,72,0.0539588,0,0,0,False
+16363701,895324,Alexis Mac Allister,Liverpool FC,Chelsea,M,64,0,0,47,0.0113006,0,0,0,False
+16363701,869856,Dominik Szoboszlai,Liverpool FC,Chelsea,M,89,0,0,58,0.0373647,0,0,0,False
+16363701,1145642,Víctor Muñoz,Liverpool FC,Chelsea,M,90,0,0,50,0.0701469,0,1,0,False
+16363701,1019322,Florian Wirtz,Liverpool FC,Chelsea,M,83,1,0,54,0.0364738,0,0,0,False
+16363701,996952,Bradley Barcola,Liverpool FC,Chelsea,M,60,0,0,30,0.00661702,0,0,0,False
+16363701,823941,Alexander Isak,Liverpool FC,Chelsea,F,64,0,0,15,0.104833,1,2,0,False
+16363701,1445945,Trey Nyoni,Liverpool FC,Chelsea,M,26,0,0,36,0.00654229,0,1,0,False
+16363701,1403111,Lewis Koumas,Liverpool FC,Chelsea,F,26,0,0,9,0.00041194,0,0,0,False
+16363701,318927,Joe Gomez,Liverpool FC,Chelsea,D,13,0,0,6,3.871e-05,0,0,0,False
+16363701,1881902,Rio Ngumoha,Liverpool FC,Chelsea,F,13,0,0,16,0.011001,0,0,0,False
+16363701,1138428,James McConnell,Liverpool FC,Chelsea,M,1,0,0,6,0.00090893,0,0,0,False
+16363695,905351,Zion Suzuki,Aston Villa,Crystal Palace,G,90,0,0,28,0.00016303,0,0,0,True
+16363695,833956,Matty Cash,Aston Villa,Crystal Palace,D,45,0,0,40,0.442417,1,2,0,True
+16363695,143334,Victor Lindelöf,Aston Villa,Crystal Palace,D,90,0,0,107,0.0384652,0,0,0,True
+16363695,864169,Pau Torres,Aston Villa,Crystal Palace,D,90,1,0,103,0.0459965,0,0,0,True
+16363695,976263,Ian Maatsen,Aston Villa,Crystal Palace,D,90,0,0,95,0.0362951,0,2,0,True
+16363695,980637,Taylor Harwood-Bellis,Aston Villa,Crystal Palace,M,90,0,0,91,0.109605,0,1,0,True
+16363695,1015267,João Gomes,Aston Villa,Crystal Palace,M,60,0,0,49,0.0107189,0,0,0,True
+16363695,250223,John McGinn,Aston Villa,Crystal Palace,M,78,0,0,70,0.1561,0,4,0,True
+16363695,1518931,Johan Manzambi,Aston Villa,Crystal Palace,M,45,0,0,25,0.00952667,0,1,0,True
+16363695,783126,Emiliano Buendía,Aston Villa,Crystal Palace,M,90,0,0,73,0.0605349,0,1,0,True
+16363695,1085381,Nicolas Jackson,Aston Villa,Crystal Palace,F,60,0,0,14,0.0251215,0,1,0,True
+16363695,1631879,Alysson,Aston Villa,Crystal Palace,F,45,0,1,37,0.0656335,0,2,0,True
+16363695,1590918,Ibrahim Mbaye,Aston Villa,Crystal Palace,F,45,0,1,47,0.305447,1,1,1,True
+16363695,184661,Leon Goretzka,Aston Villa,Crystal Palace,M,30,0,0,20,0.0152935,0,0,0,True
+16363695,2070311,Brian Madjo,Aston Villa,Crystal Palace,F,30,0,1,7,0.0,0,0,0,True
+16363695,98435,Ross Barkley,Aston Villa,Crystal Palace,M,12,0,0,19,0.0276328,0,0,0,True
+16363695,788134,Dean Henderson,Crystal Palace,Aston Villa,G,90,0,0,49,0.00127462,0,0,0,False
+16363695,931844,Chris Richards,Crystal Palace,Aston Villa,D,90,0,0,39,0.00315685,0,0,0,False
+16363695,827243,Axel Disasi,Crystal Palace,Aston Villa,D,90,0,0,44,0.0032016,0,1,1,False
+16363695,1471671,Jaydee Canvot,Crystal Palace,Aston Villa,D,90,0,0,68,0.00268654,0,0,0,False
+16363695,859773,Óscar Mingueza,Crystal Palace,Aston Villa,M,90,0,0,41,0.00473866,0,0,0,False
+16363695,1109771,Adam Wharton,Crystal Palace,Aston Villa,M,88,0,0,38,0.00853224,0,0,0,False
+16363695,794338,Daichi Kamada,Crystal Palace,Aston Villa,M,90,0,0,54,0.00801798,0,1,0,False
+16363695,802695,Ben Chilwell,Crystal Palace,Aston Villa,M,77,0,0,38,0.026161,0,0,0,False
+16363695,1106824,Darío Osorio,Crystal Palace,Aston Villa,F,69,0,0,28,0.025056,0,1,1,False
+16363695,984624,Yéremy Pino,Crystal Palace,Aston Villa,F,77,0,1,50,0.139343,1,1,1,False
+16363695,848276,Jean-Philippe Mateta,Crystal Palace,Aston Villa,F,78,1,2,17,0.00877845,0,0,0,False
+16363695,935543,Dwight McNeil,Crystal Palace,Aston Villa,F,21,0,0,7,0.160983,1,1,0,False
+16363695,1403362,Anan Khalaili,Crystal Palace,Aston Villa,D,13,0,0,8,2.22e-06,0,0,0,False
+16363695,959805,Quinten Timber,Crystal Palace,Aston Villa,M,13,0,0,6,0.0,0,0,0,False
+16363695,876599,Jørgen Strand Larsen,Crystal Palace,Aston Villa,F,12,0,0,7,0.0,0,0,0,False
+16363695,355796,Jefferson Lerma,Crystal Palace,Aston Villa,M,9,0,0,2,0.0,0,0,0,False
+16363698,882604,Đorđe Petrović,Bournemouth,Hull City,G,90,0,0,33,0.00043384,0,0,0,True
+16363698,44566,Adam Smith,Bournemouth,Hull City,D,71,0,0,45,0.0110502,0,0,0,True
+16363698,1156586,James Hill,Bournemouth,Hull City,D,90,0,0,91,0.0596755,0,1,0,True
+16363698,1006069,António Silva,Bournemouth,Hull City,D,90,1,0,105,0.115436,0,3,0,True
+16363698,999028,Adrien Truffert,Bournemouth,Hull City,D,90,0,0,89,0.177294,0,1,0,True
+16363698,800419,Tyler Adams,Bournemouth,Hull City,M,63,0,0,66,0.0211581,0,0,0,True
+16363698,1104986,Alex Scott,Bournemouth,Hull City,M,63,0,0,67,0.023508,0,2,0,True
+16363698,1464966,Rayan,Bournemouth,Hull City,M,63,0,0,27,0.155284,0,4,0,True
+16363698,851596,Justin Kluivert,Bournemouth,Hull City,M,90,0,0,77,0.0486936,0,2,0,True
+16363698,895576,Marcus Tavernier,Bournemouth,Hull City,M,76,0,0,65,0.12824,1,2,0,True
+16363698,998490,Evanilson,Bournemouth,Hull City,F,90,1,0,39,0.110288,0,2,0,True
+16363698,548188,Lewis Cook,Bournemouth,Hull City,M,27,0,0,50,0.0376107,0,0,0,True
+16363698,322391,Ryan Christie,Bournemouth,Hull City,M,27,0,0,22,0.00821859,0,0,0,True
+16363698,1426228,Eli Junior Kroupi,Bournemouth,Hull City,F,27,0,0,16,0.0130554,0,0,0,True
+16363698,855731,David Brooks,Bournemouth,Hull City,M,19,0,0,28,0.044741,0,0,0,True
+16363698,991478,Amine Adli,Bournemouth,Hull City,F,14,0,0,20,0.0305087,0,1,0,True
+16363698,953414,Konstantinos Tzolakis,Hull City,Bournemouth,G,90,0,0,51,0.00050662,0,0,0,False
+16363698,1087514,Brooke Norton-Cuffy,Hull City,Bournemouth,D,71,0,0,43,0.00313196,0,0,0,False
+16363698,307274,Semi Ajayi,Hull City,Bournemouth,D,90,1,0,39,0.0001819,0,0,0,False
+16363698,100578,John Egan,Hull City,Bournemouth,D,90,0,0,32,0.00179162,0,0,0,False
+16363698,1458073,Nobel Mendy,Hull City,Bournemouth,D,90,0,0,36,0.0016721,0,0,0,False
+16363698,931304,Ryan Giles,Hull City,Bournemouth,D,89,0,0,34,0.172863,0,2,0,False
+16363698,140479,Matt Crooks,Hull City,Bournemouth,M,90,0,0,39,0.0257197,0,0,0,False
+16363698,1012657,Lucas Gourna-Douath,Hull City,Bournemouth,M,64,0,1,30,0.0199071,0,0,0,False
+16363698,864474,Regan Slater,Hull City,Bournemouth,M,90,0,0,43,0.0404071,0,0,0,False
+16363698,911039,Sorba Thomas,Hull City,Bournemouth,M,71,0,0,26,0.0223507,0,0,0,False
+16363698,1063235,Mohamed Ali Cho,Hull City,Bournemouth,F,64,0,0,24,0.00591875,0,0,0,False
+16363698,1125839,Mohamed Belloumi,Hull City,Bournemouth,F,26,0,1,17,0.0134159,0,1,0,False
+16363698,1427971,Jens Hjertø-Dahl,Hull City,Bournemouth,M,26,0,0,6,4.713e-05,0,0,0,False
+16363698,827587,Lewie Coyle,Hull City,Bournemouth,D,19,0,0,9,0.0,0,0,0,False
+16363698,1462742,Ilyas Ansah,Hull City,Bournemouth,F,19,0,0,11,1.929e-05,0,0,0,False
+16363698,592876,Paddy McNair,Hull City,Bournemouth,D,8,0,0,3,0.0,0,0,0,False
+16363703,980643,James Trafford,Leeds United,Ipswich Town,G,90,0,0,30,0.0013442,0,0,0,True
+16363703,827681,James Justin,Leeds United,Ipswich Town,D,76,0,0,52,0.00293759,0,0,0,True
+16363703,282229,Nico Elvedi,Leeds United,Ipswich Town,D,90,0,0,111,0.181188,1,1,1,True
+16363703,1118177,Tarik Muharemović,Leeds United,Ipswich Town,D,90,0,0,116,0.0409949,0,1,0,True
+16363703,929132,Jayden Bogle,Leeds United,Ipswich Town,M,90,0,0,62,0.0608881,0,0,0,True
+16363703,847097,Ethan Ampadu,Leeds United,Ipswich Town,M,90,0,0,92,0.045119,0,2,0,True
+16363703,871886,Ao Tanaka,Leeds United,Ipswich Town,M,76,0,0,58,0.0346422,0,0,0,True
+16363703,834308,Gabriel Gudmundsson,Leeds United,Ipswich Town,M,90,0,0,81,0.00988939,0,0,0,True
+16363703,866191,Sean Longstaff,Leeds United,Ipswich Town,F,64,0,0,34,0.0254773,1,2,0,True
+16363703,865523,Noah Okafor,Leeds United,Ipswich Town,F,45,0,0,25,0.00303715,0,0,0,True
+16363703,372344,Dominic Calvert-Lewin,Leeds United,Ipswich Town,F,90,2,2,39,0.00771396,0,0,0,True
+16363703,973431,Brenden Aaronson,Leeds United,Ipswich Town,M,44,0,0,26,0.00081373,0,0,0,True
+16363703,889861,Anton Stach,Leeds United,Ipswich Town,M,26,0,0,8,0.00039588,0,0,0,True
+16363703,355528,Harry Wilson,Leeds United,Ipswich Town,F,14,0,0,13,0.00313304,0,0,0,True
+16363703,803185,Lukas Nmecha,Leeds United,Ipswich Town,F,14,0,0,7,0.117026,1,1,1,True
+16363703,886930,Jaka Bijol,Leeds United,Ipswich Town,D,1,0,0,0,0.0,0,0,0,True
+16363703,198038,Christian Walton,Ipswich Town,Leeds United,G,90,0,0,53,0.0103938,0,1,0,False
+16363703,856719,Dara O'Shea,Ipswich Town,Leeds United,D,90,0,0,80,0.0706614,1,1,0,False
+16363703,825719,Issa Diop,Ipswich Town,Leeds United,D,90,0,0,60,0.00254218,0,0,0,False
+16363703,990821,Jacob Greaves,Ipswich Town,Leeds United,D,90,0,0,57,0.00630654,0,0,0,False
+16363703,1930811,Abdoul Ouattara,Ipswich Town,Leeds United,M,88,0,0,51,0.00635458,0,0,0,False
+16363703,855845,Florentino Luís,Ipswich Town,Leeds United,M,90,0,1,59,0.00507149,0,0,0,False
+16363703,371222,Saša Lukić,Ipswich Town,Leeds United,M,75,0,0,54,0.0169429,0,0,0,False
+16363703,963493,Leif Davis,Ipswich Town,Leeds United,M,90,0,0,45,0.129127,0,1,0,False
+16363703,1103589,Abdul Fatawu Issahaku,Ipswich Town,Leeds United,F,64,0,0,33,0.0072039,0,0,0,False
+16363703,973556,Julio Enciso,Ipswich Town,Leeds United,F,64,0,0,29,0.0102183,0,0,0,False
+16363703,1128844,Emersonn,Ipswich Town,Leeds United,F,75,1,0,29,0.00057366,0,0,0,False
+16363703,921005,Jack Clarke,Ipswich Town,Leeds United,F,26,0,0,19,0.0440513,1,1,1,False
+16363703,832420,Daizen Maeda,Ipswich Town,Leeds United,F,26,0,0,16,0.0338583,0,1,0,False
+16363703,856495,Azor Matusiwa,Ipswich Town,Leeds United,M,15,0,0,10,0.00032914,0,0,0,False
+16363703,875137,Zian Flemming,Ipswich Town,Leeds United,F,15,0,0,7,0.0133285,0,1,0,False
+16363703,886802,Cédric Kipré,Ipswich Town,Leeds United,D,2,0,0,6,3.155e-05,0,0,0,False
+16363705,964753,Senne Lammens,Manchester United,Coventry City,G,90,0,0,47,0.0014909,0,0,0,True
+16363705,843200,Diogo Dalot,Manchester United,Coventry City,D,90,0,0,89,0.284948,1,2,1,True
+16363705,1153315,Leny Yoro,Manchester United,Coventry City,D,4,0,0,4,2.091e-05,0,0,0,True
+16363705,149380,Harry Maguire,Manchester United,Coventry City,D,76,0,0,51,0.0586919,0,1,0,True
+16363705,190839,Luke Shaw,Manchester United,Coventry City,D,45,0,0,29,0.134579,0,1,0,True
+16363705,331737,Youri Tielemans,Manchester United,Coventry City,M,90,0,0,78,0.0320974,0,0,0,True
+16363705,1105779,Andrey Santos,Manchester United,Coventry City,M,90,0,0,86,0.0467152,0,1,0,True
+16363705,927083,Bryan Mbeumo,Manchester United,Coventry City,M,76,1,0,57,0.0583746,0,0,0,True
+16363705,288205,Bruno Fernandes,Manchester United,Coventry City,M,90,1,1,89,0.753423,2,8,2,True
+16363705,836694,Mason Mount,Manchester United,Coventry City,M,90,0,0,59,0.0371405,0,2,0,True
+16363705,886363,Matheus Cunha,Manchester United,Coventry City,F,69,0,2,46,0.0656385,0,1,0,True
+16363705,803031,Matthijs de Ligt,Manchester United,Coventry City,D,86,0,0,39,0.0524035,0,1,0,True
+16363705,1445799,Ayden Heaven,Manchester United,Coventry City,D,45,0,0,21,0.00726466,0,0,0,True
+16363705,1397168,Patrick Dorgu,Manchester United,Coventry City,D,21,0,0,13,0.108325,1,2,0,True
+16363705,847030,Noussair Mazraoui,Manchester United,Coventry City,D,14,0,0,8,0.00534362,0,0,0,True
+16363705,917007,Joshua Zirkzee,Manchester United,Coventry City,F,14,0,0,15,0.00364714,0,0,0,True
+16363705,1005800,Carl Rushworth,Coventry City,Manchester United,G,90,0,0,63,0.0007763,0,0,0,False
+16363705,948723,Milan van Ewijk,Coventry City,Manchester United,D,62,0,0,38,0.0112369,0,0,0,False
+16363705,1033352,Bobby Thomas,Coventry City,Manchester United,D,90,0,0,53,0.00542056,0,0,0,False
+16363705,855864,Ethan Pinnock,Coventry City,Manchester United,D,90,0,0,49,0.00537646,0,0,0,False
+16363705,1402791,Stephen Mfuni,Coventry City,Manchester United,D,90,0,0,58,0.0143709,0,3,0,False
+16363705,837011,Victor Torp,Coventry City,Manchester United,M,90,0,0,63,0.0531314,0,1,0,False
+16363705,340713,Matt Grimes,Coventry City,Manchester United,M,62,0,0,59,0.00906015,0,0,0,False
+16363705,978927,Tatsuhiro Sakamoto,Coventry City,Manchester United,M,90,0,0,50,0.310586,0,1,0,False
+16363705,979565,Jack Rudoni,Coventry City,Manchester United,M,90,0,1,69,0.0193657,0,0,0,False
+16363705,911851,Yann Gboho,Coventry City,Manchester United,M,45,0,0,20,0.0243055,0,0,0,False
+16363705,846061,Brandon Thomas-Asante,Coventry City,Manchester United,F,79,0,0,16,0.0352199,0,1,0,False
+16363705,791985,Jay DaSilva,Coventry City,Manchester United,D,45,0,0,33,0.0132488,0,0,0,False
+16363705,861315,Ephron Mason-Clark,Coventry City,Manchester United,M,28,0,0,8,0.00537458,0,0,0,False
+16363705,837495,Gustavo Hamer,Coventry City,Manchester United,M,28,0,0,20,0.00770141,0,0,0,False
+16363705,1514916,Sidiki Cherif,Coventry City,Manchester United,F,11,0,0,1,0.00110625,0,0,0,False
+16363707,78152,Matz Sels,Nottingham Forest,Brighton & Hove Albion,G,90,0,0,37,0.00312339,0,0,0,True
+16363707,1170722,Jair,Nottingham Forest,Brighton & Hove Albion,D,90,0,0,61,0.0102648,0,0,0,True
+16363707,1394342,Ousmane Diomande,Nottingham Forest,Brighton & Hove Albion,D,90,0,0,57,0.00160857,0,0,0,True
+16363707,1199282,Murillo,Nottingham Forest,Brighton & Hove Albion,D,90,0,0,61,0.00805023,0,1,0,True
+16363707,870360,Daniel Muñoz,Nottingham Forest,Brighton & Hove Albion,M,90,0,0,59,0.137037,0,1,0,True
+16363707,791079,Xaver Schlager,Nottingham Forest,Brighton & Hove Albion,M,90,0,0,51,0.0343025,0,0,0,True
+16363707,846252,Ryan Yates,Nottingham Forest,Brighton & Hove Albion,M,57,1,0,34,0.00478918,1,1,0,True
+16363707,927356,Neco Williams,Nottingham Forest,Brighton & Hove Albion,M,69,0,0,47,0.160975,0,1,0,True
+16363707,944327,Dan Ndoye,Nottingham Forest,Brighton & Hove Albion,F,57,1,0,24,0.0243477,0,0,0,True
+16363707,865912,Morgan Gibbs-White,Nottingham Forest,Brighton & Hove Albion,F,90,1,0,57,0.223095,1,4,0,True
+16363707,981619,Igor Jesus,Nottingham Forest,Brighton & Hove Albion,F,79,0,0,50,0.0219179,0,1,0,True
+16363707,843754,Ibrahim Sangaré,Nottingham Forest,Brighton & Hove Albion,M,33,0,0,22,0.0268052,0,0,0,True
+16363707,50480,Chris Wood,Nottingham Forest,Brighton & Hove Albion,F,33,0,0,15,0.0142424,0,1,0,True
+16363707,979144,Luca Netz,Nottingham Forest,Brighton & Hove Albion,D,21,0,0,10,0.00108979,0,0,0,True
+16363707,867442,Callum Hudson Odoi,Nottingham Forest,Brighton & Hove Albion,F,11,0,0,11,0.00559342,0,0,0,True
+16363707,994363,Bart Verbruggen,Brighton & Hove Albion,Nottingham Forest,G,90,0,0,51,0.0003999,0,0,0,False
+16363707,988333,Costinha,Brighton & Hove Albion,Nottingham Forest,D,90,0,0,69,0.0347033,0,0,0,False
+16363707,1405212,Luka Vušković,Brighton & Hove Albion,Nottingham Forest,D,90,0,0,140,0.0717058,0,1,0,False
+16363707,836675,Pascal Struijk,Brighton & Hove Albion,Nottingham Forest,D,90,1,0,117,0.0219229,0,0,0,False
+16363707,825844,Ferdi Kadıoğlu,Brighton & Hove Albion,Nottingham Forest,D,68,0,0,62,0.0584293,0,2,0,False
+16363707,48480,Pascal Groß,Brighton & Hove Albion,Nottingham Forest,M,90,0,0,103,0.413939,1,4,0,False
+16363707,1464641,Chema Andrés,Brighton & Hove Albion,Nottingham Forest,M,90,0,0,71,0.0167049,0,0,0,False
+16363707,1065588,Diego Gómez,Brighton & Hove Albion,Nottingham Forest,M,79,1,0,58,0.0740087,0,2,0,False
+16363707,1036269,Yasin Ayari,Brighton & Hove Albion,Nottingham Forest,M,90,0,0,49,0.153752,1,2,0,False
+16363707,997152,Maxim De Cuyper,Brighton & Hove Albion,Nottingham Forest,M,68,2,0,48,0.0714221,0,1,0,False
+16363707,946695,Georginio Rutter,Brighton & Hove Albion,Nottingham Forest,F,79,0,0,31,0.0176269,0,0,0,False
+16363707,1049534,Jaouen Hadjam,Brighton & Hove Albion,Nottingham Forest,D,22,0,0,29,0.00432429,0,1,0,False
+16363707,1400106,Yankuba Minteh,Brighton & Hove Albion,Nottingham Forest,F,22,0,0,13,0.00071516,0,0,0,False
+16363707,1142315,Jack Hinshelwood,Brighton & Hove Albion,Nottingham Forest,M,11,0,0,8,0.00086456,0,0,0,False
+16363707,1416535,Charalampos Kostoulas,Brighton & Hove Albion,Nottingham Forest,F,11,0,0,4,3.56e-06,0,0,0,False
+16363700,827362,Caoimhin Kelleher,Brentford,Manchester City,G,90,0,0,50,0.00770536,0,0,0,True
+16363700,1137431,Michael Kayode,Brentford,Manchester City,D,90,0,0,73,0.0120224,0,0,0,True
+16363700,576384,Kristoffer Ajer,Brentford,Manchester City,D,90,0,0,83,0.112321,0,1,0,True
+16363700,924378,Sepp van den Berg,Brentford,Manchester City,D,90,0,0,51,0.00476865,0,0,0,True
+16363700,972421,Keane Lewis-Potter,Brentford,Manchester City,D,67,0,0,44,0.266943,0,1,0,True
+16363700,1064697,Mamadou Sangare,Brentford,Manchester City,M,67,0,0,54,0.0477949,0,1,0,True
+16363700,814873,Vitaly Janelt,Brentford,Manchester City,M,80,0,0,46,0.0634452,0,1,0,True
+16363700,1020680,Jaidon Anthony,Brentford,Manchester City,M,67,0,0,41,0.0100937,0,0,0,True
+16363700,907072,Mikkel Damsgaard,Brentford,Manchester City,M,85,0,0,54,0.154426,0,2,0,True
+16363700,1106451,Dango Ouattara,Brentford,Manchester City,M,90,0,0,28,0.0865534,0,1,0,True
+16363700,1016907,Igor Thiago,Brentford,Manchester City,F,90,0,1,38,0.013754,0,1,0,True
+16363700,1471764,El Hadji Malick Diouf,Brentford,Manchester City,D,23,0,0,26,0.131732,0,1,0,True
+16363700,1031258,Yehor Yarmoliuk,Brentford,Manchester City,M,23,0,0,35,0.00996776,0,0,0,True
+16363700,1006387,Kevin Schade,Brentford,Manchester City,M,23,0,0,11,0.013993,0,1,0,True
+16363700,799251,Mathias Jensen,Brentford,Manchester City,M,10,0,0,18,0.00582059,0,0,0,True
+16363700,991604,Fabio Carvalho,Brentford,Manchester City,M,12,0,0,5,0.00082184,0,0,0,True
+16363700,824509,Gianluigi Donnarumma,Manchester City,Brentford,G,90,0,0,44,0.00024651,0,0,0,False
+16363700,945122,Matheus Nunes,Manchester City,Brentford,D,90,0,0,62,0.020547,0,1,0,False
+16363700,318941,Rúben Dias,Manchester City,Brentford,D,90,0,0,55,0.00430896,0,0,0,False
+16363700,877994,Marc Guéhi,Manchester City,Brentford,D,90,0,0,54,0.00560337,0,0,0,False
+16363700,1142703,Nico O'Reilly,Manchester City,Brentford,D,77,0,0,44,0.0193444,0,1,0,False
+16363700,994546,Elliot Anderson,Manchester City,Brentford,M,90,0,0,65,0.039449,1,2,0,False
+16363700,136710,Mateo Kovačić,Manchester City,Brentford,M,55,0,0,44,0.0214214,0,1,0,False
+16363700,914309,Iliman Ndiaye,Manchester City,Brentford,M,55,0,0,31,0.194111,0,1,0,False
+16363700,974505,Enzo Fernández,Manchester City,Brentford,M,66,0,0,47,0.0208202,0,1,0,False
+16363700,934354,Antoine Semenyo,Manchester City,Brentford,M,66,0,0,42,0.0600883,0,0,0,False
+16363700,839956,Erling Haaland,Manchester City,Brentford,F,90,0,1,18,0.0461621,0,1,0,False
+16363700,1564180,Ayyoub Bouaddi,Manchester City,Brentford,M,35,0,0,19,0.0102565,0,1,0,False
+16363700,859765,Phil Foden,Manchester City,Brentford,M,35,0,0,25,0.0157946,0,1,0,False
+16363700,964994,Joško Gvardiol,Manchester City,Brentford,D,24,0,0,15,0.00385136,0,0,0,False
+16363700,934386,Jérémy Doku,Manchester City,Brentford,F,24,0,0,12,0.00245264,0,0,0,False
+16363700,979128,Rayan Cherki,Manchester City,Brentford,M,13,1,0,14,0.0142149,0,0,0,False
+16363702,138530,Jordan Pickford,Everton,Fulham,G,90,0,0,50,0.00328578,0,0,0,True
+16363702,1064082,Merlin Röhl,Everton,Fulham,D,90,0,0,60,0.0489039,0,0,0,True
+16363702,110846,Michael Keane,Everton,Fulham,D,90,0,0,49,0.00394377,0,0,0,True
+16363702,979563,Jarrad Branthwaite,Everton,Fulham,D,90,0,0,67,0.00550637,0,0,0,True
+16363702,876643,Vitaliy Mykolenko,Everton,Fulham,D,90,0,0,70,0.0145467,0,0,0,True
+16363702,1008471,Hayden Hackney,Everton,Fulham,M,86,0,0,65,0.20607,0,2,0,True
+16363702,927361,James Garner,Everton,Fulham,M,90,0,0,85,0.298462,0,2,0,True
+16363702,1174472,Tyler Dibling,Everton,Fulham,M,86,0,0,39,0.010074,0,1,0,True
+16363702,861970,Kiernan Dewsbury-Hall,Everton,Fulham,M,90,0,1,62,0.216027,1,3,0,True
+16363702,189061,Jack Grealish,Everton,Fulham,M,90,1,0,48,0.138853,0,5,0,True
+16363702,1395746,Thierno Barry,Everton,Fulham,F,90,1,1,27,0.00830661,0,0,0,True
+16363702,1627560,Harrison Armstrong,Everton,Fulham,M,8,0,0,6,0.0053517,0,0,0,True
+16363702,1403061,Tyrique George,Everton,Fulham,F,8,0,0,2,0.00045099,0,0,0,True
+16363702,103335,Bernd Leno,Fulham,Everton,G,90,0,0,68,0.00107483,0,0,0,False
+16363702,329417,Timothy Castagne,Fulham,Everton,D,59,0,0,28,0.00017941,0,0,0,False
+16363702,988672,David Affengruber,Fulham,Everton,D,90,0,0,77,0.153681,0,1,0,False
+16363702,861972,Calvin Bassey,Fulham,Everton,D,90,0,0,62,0.00332181,0,0,0,False
+16363702,803174,Antonee Robinson,Fulham,Everton,D,90,0,0,57,0.0242672,0,1,0,False
+16363702,793167,Sander Berge,Fulham,Everton,M,90,0,0,80,0.0182176,0,1,0,False
+16363702,1131449,Shea Charles,Fulham,Everton,M,90,0,0,63,0.342939,1,1,1,False
+16363702,836698,Ryan Sessegnon,Fulham,Everton,M,14,0,0,11,0.00097551,0,0,0,False
+16363702,1142211,Hugo Larsson,Fulham,Everton,M,30,0,1,16,0.00058885,0,0,0,False
+16363702,1402688,César Palacios,Fulham,Everton,M,59,0,0,22,0.0652963,0,0,0,False
+16363702,1015256,Rodrigo Muniz,Fulham,Everton,F,90,0,0,32,0.189134,1,2,1,False
+16363702,1112879,Kevin,Fulham,Everton,F,76,0,0,42,0.305742,0,3,0,False
+16363702,1546231,Josh King,Fulham,Everton,M,29,0,0,6,1.225e-05,0,0,0,False
+16363702,190877,Kenny Tete,Fulham,Everton,D,31,0,1,29,0.0894523,0,2,0,False
+16363702,82566,Tom Cairney,Fulham,Everton,M,31,0,0,42,0.0327884,0,0,0,False
+16363702,352770,Alex Iwobi,Fulham,Everton,F,31,0,0,38,0.172887,0,2,0,False
+16363706,963744,Lukáš Horníček,Newcastle United,Sunderland,G,90,0,0,46,0.00436713,0,0,0,True
+16363706,980634,Tino Livramento,Newcastle United,Sunderland,D,22,0,0,18,0.00475403,0,0,0,True
+16363706,1014286,Malick Thiaw,Newcastle United,Sunderland,D,90,0,0,82,0.0435232,0,0,0,True
+16363706,99090,Dan Burn,Newcastle United,Sunderland,D,90,0,0,81,0.0604058,0,2,0,True
+16363706,1136730,Lewis Hall,Newcastle United,Sunderland,D,90,1,0,90,0.0772757,0,0,0,True
+16363706,1400650,Lewis Miley,Newcastle United,Sunderland,M,90,1,0,75,0.0114266,0,1,0,True
+16363706,975937,Jacob Ramsey,Newcastle United,Sunderland,M,80,0,0,67,0.051121,0,1,0,True
+16363706,979232,Anthony Elanga,Newcastle United,Sunderland,M,80,1,0,48,0.29541,1,2,0,True
+16363706,888550,Joe Willock,Newcastle United,Sunderland,M,63,0,0,55,0.025974,0,1,0,True
+16363706,855647,Harvey Barnes,Newcastle United,Sunderland,M,90,0,0,63,0.268886,1,3,0,True
+16363706,1122603,William Osula,Newcastle United,Sunderland,F,80,0,0,17,0.008238,0,0,0,True
+16363706,1102791,Amar Dedić,Newcastle United,Sunderland,D,30,0,0,17,0.0112877,0,0,0,True
+16363706,560128,Joelinton,Newcastle United,Sunderland,M,27,0,0,29,0.0179966,0,1,0,True
+16363706,954056,Nico González,Newcastle United,Sunderland,M,10,0,0,12,0.00366604,0,0,0,True
+16363706,372336,Jacob Murphy,Newcastle United,Sunderland,M,10,0,0,7,0.050295,0,1,0,True
+16363706,1149144,Matías Fernández-Pardo,Newcastle United,Sunderland,F,10,0,0,6,0.00691338,0,0,0,True
+16363706,1012928,Robin Roefs,Sunderland,Newcastle United,G,90,0,0,52,0.00099549,0,0,0,False
+16363706,780014,Nordi Mukiele,Sunderland,Newcastle United,D,90,0,0,65,0.00130581,0,0,0,False
+16363706,794953,Kevin Danso,Sunderland,Newcastle United,D,90,0,0,39,0.00811686,0,0,0,False
+16363706,365812,Luke O'Nien,Sunderland,Newcastle United,D,90,0,0,35,0.00071745,0,0,0,False
+16363706,831424,Reinildo Mandava,Sunderland,Newcastle United,D,90,0,0,30,0.00229041,0,0,0,False
+16363706,2137673,Jules Ahoka,Sunderland,Newcastle United,M,90,0,0,59,0.00034611,0,0,0,False
+16363706,1171539,Noah Sadiki,Sunderland,Newcastle United,M,90,0,0,47,0.0458002,0,0,0,False
+16363706,989034,Trai Hume,Sunderland,Newcastle United,M,90,0,1,35,0.00998994,0,2,0,False
+16363706,1394089,Chris Rigg,Sunderland,Newcastle United,M,90,0,0,30,0.0108132,0,2,0,False
+16363706,1142675,Chemsdine Talbi,Sunderland,Newcastle United,M,63,0,0,18,0.0200971,0,0,0,False
+16363706,877980,Wilson Isidor,Sunderland,Newcastle United,F,81,0,0,20,0.137534,0,0,0,False
+16363706,1116571,Nilson Angulo,Sunderland,Newcastle United,F,27,0,0,15,0.00092757,0,0,0,False
+16363706,1432254,Timur Tuterov,Sunderland,Newcastle United,F,9,0,0,2,0.00086203,0,0,0,False
+16363708,1031251,Antonín Kinský,Tottenham Hotspur,Arsenal,G,90,0,0,45,0.00107606,0,0,0,True
+16363708,913654,Pedro Porro,Tottenham Hotspur,Arsenal,D,90,0,0,61,0.0113373,0,0,0,True
+16363708,962012,Jan Paul van Hecke,Tottenham Hotspur,Arsenal,D,90,0,0,62,0.0115895,0,1,0,True
+16363708,998247,Micky van de Ven,Tottenham Hotspur,Arsenal,D,90,0,0,63,0.00710597,0,0,0,True
+16363708,262911,Andy Robertson,Tottenham Hotspur,Arsenal,D,90,0,0,66,0.329917,1,4,1,True
+16363708,892673,Sandro Tonali,Tottenham Hotspur,Arsenal,M,89,1,0,48,0.0176598,0,0,0,True
+16363708,791190,Rodrigo Bentancur,Tottenham Hotspur,Arsenal,M,90,0,0,40,0.0134332,0,0,0,True
+16363708,905163,Mohammed Kudus,Tottenham Hotspur,Arsenal,M,89,0,1,44,0.00981955,0,0,0,True
+16363708,356398,James Maddison,Tottenham Hotspur,Arsenal,M,71,1,0,29,0.128732,1,1,0,True
+16363708,1471591,Luca Williams-Barnett,Tottenham Hotspur,Arsenal,M,89,0,0,36,0.0579291,0,0,0,True
+16363708,361420,Dominic Solanke,Tottenham Hotspur,Arsenal,F,90,0,0,34,0.0476501,0,3,0,True
+16363708,1391251,Lucas Bergvall,Tottenham Hotspur,Arsenal,M,19,0,0,8,0.00011097,0,1,0,True
+16363708,928124,Dejan Kulusevski,Tottenham Hotspur,Arsenal,M,1,0,0,1,0.00354412,0,0,0,True
+16363708,873554,Omar Marmoush,Tottenham Hotspur,Arsenal,F,1,0,0,1,0.0,0,0,0,True
+16363708,1142335,Archie Gray,Tottenham Hotspur,Arsenal,M,1,0,0,0,0.0,0,0,0,True
+16363708,581310,David Raya,Arsenal,Tottenham Hotspur,G,90,0,0,45,0.00073158,0,0,0,False
+16363708,958959,Jurriën Timber,Arsenal,Tottenham Hotspur,D,90,0,0,71,0.112154,0,0,0,False
+16363708,827679,Ezri Konsa,Arsenal,Tottenham Hotspur,D,90,0,0,99,0.00771263,0,0,0,False
+16363708,869792,Gabriel Magalhães,Arsenal,Tottenham Hotspur,D,90,0,1,93,0.0625231,0,0,0,False
+16363708,957602,Riccardo Calafiori,Arsenal,Tottenham Hotspur,D,61,0,0,30,0.0290426,0,1,0,False
+16363708,856714,Declan Rice,Arsenal,Tottenham Hotspur,M,90,0,0,85,0.189027,0,2,1,False
+16363708,866469,Bruno Guimarães,Arsenal,Tottenham Hotspur,M,81,1,0,60,0.0927785,0,1,0,False
+16363708,966547,Noni Madueke,Arsenal,Tottenham Hotspur,M,70,0,0,42,0.0523777,0,1,0,False
+16363708,547410,Martin Ødegaard,Arsenal,Tottenham Hotspur,M,62,0,0,51,0.014241,0,1,0,False
+16363708,864921,Eberechi Eze,Arsenal,Tottenham Hotspur,M,90,0,0,55,0.198879,1,2,0,False
+16363708,836705,Kai Havertz,Arsenal,Tottenham Hotspur,F,61,0,0,26,0.0115232,0,0,0,False
+16363708,1002837,Piero Hincapié,Arsenal,Tottenham Hotspur,D,29,0,0,24,0.00457601,0,0,0,False
+16363708,804508,Viktor Gyökeres,Arsenal,Tottenham Hotspur,F,29,1,0,11,0.00196092,0,0,0,False
+16363708,592010,Mikel Merino,Arsenal,Tottenham Hotspur,M,28,0,0,11,0.00993116,0,0,0,False
+16363708,1917626,Max Dowman,Arsenal,Tottenham Hotspur,F,20,0,0,9,0.00530128,1,1,0,False
+16363708,1423711,Myles Lewis-Skelly,Arsenal,Tottenham Hotspur,D,9,0,0,22,0.013272,0,0,0,False
+16363714,103335,Bernd Leno,Fulham,Brentford,G,90,0,0,54,0.00217861,0,0,0,True
+16363714,190877,Kenny Tete,Fulham,Brentford,D,77,0,0,54,0.0260644,0,0,0,True
+16363714,988672,David Affengruber,Fulham,Brentford,D,90,0,0,77,0.00660258,0,0,0,True
+16363714,868715,Jorge Cuenca,Fulham,Brentford,D,67,0,0,53,0.00658412,0,0,0,True
+16363714,803174,Antonee Robinson,Fulham,Brentford,D,90,0,0,73,0.16851,0,2,0,True
+16363714,793167,Sander Berge,Fulham,Brentford,M,90,0,0,76,0.33073,1,3,0,True
+16363714,1131449,Shea Charles,Fulham,Brentford,M,67,0,0,57,0.16074,0,2,0,True
+16363714,352770,Alex Iwobi,Fulham,Brentford,M,77,0,0,39,0.00960951,0,1,0,True
+16363714,1402688,César Palacios,Fulham,Brentford,M,52,0,0,33,0.00563192,0,1,0,True
+16363714,1112879,Kevin,Fulham,Brentford,M,77,0,0,33,0.00670062,0,0,0,True
+16363714,1015256,Rodrigo Muniz,Fulham,Brentford,F,90,0,0,37,0.0242156,0,1,0,True
+16363714,1402716,Gonzalo García,Fulham,Brentford,F,38,1,0,12,0.00108379,0,1,0,True
+16363714,362682,Joachim Andersen,Fulham,Brentford,D,23,0,0,19,0.00019458,0,0,0,True
+16363714,82566,Tom Cairney,Fulham,Brentford,M,23,0,0,33,0.101332,0,4,0,True
+16363714,329417,Timothy Castagne,Fulham,Brentford,D,13,0,0,12,0.00277893,1,1,0,True
+16363714,1142683,Manuel Ángel Morán,Fulham,Brentford,M,13,1,0,14,0.0264751,0,0,0,True
+16363714,1899764,Macauley Zepa,Fulham,Brentford,F,13,0,0,17,0.188736,0,1,0,True
+16363714,827362,Caoimhin Kelleher,Brentford,Fulham,G,90,0,0,62,0.00087668,0,0,0,False
+16363714,1137431,Michael Kayode,Brentford,Fulham,D,90,0,0,72,0.0958388,0,1,0,False
+16363714,924378,Sepp van den Berg,Brentford,Fulham,D,90,0,0,65,0.00149919,0,0,0,False
+16363714,814873,Vitaly Janelt,Brentford,Fulham,D,90,0,0,64,0.0122138,0,0,0,False
+16363714,972421,Keane Lewis-Potter,Brentford,Fulham,D,76,0,1,48,0.10017,0,1,0,False
+16363714,1031258,Yehor Yarmoliuk,Brentford,Fulham,M,45,0,0,49,0.059697,0,0,0,False
+16363714,1064697,Mamadou Sangare,Brentford,Fulham,M,90,0,0,69,0.0209721,0,0,0,False
+16363714,1106451,Dango Ouattara,Brentford,Fulham,M,61,0,0,34,0.0372528,0,0,0,False
+16363714,907072,Mikkel Damsgaard,Brentford,Fulham,M,87,0,0,75,0.592576,2,4,0,False
+16363714,1020680,Jaidon Anthony,Brentford,Fulham,M,90,1,1,53,0.0576127,0,0,0,False
+16363714,1016907,Igor Thiago,Brentford,Fulham,F,90,1,0,36,0.027195,0,1,0,False
+16363714,799251,Mathias Jensen,Brentford,Fulham,M,45,0,0,26,0.0110581,0,1,0,False
+16363714,1006387,Kevin Schade,Brentford,Fulham,M,29,0,0,8,0.0,0,0,0,False
+16363714,1471764,El Hadji Malick Diouf,Brentford,Fulham,D,14,0,0,4,0.0,0,0,0,False
+16363714,991604,Fabio Carvalho,Brentford,Fulham,M,3,0,0,2,3.68e-06,0,0,0,False
+16363716,198038,Christian Walton,Ipswich Town,Newcastle United,G,90,0,0,61,0.00198203,0,0,0,True
+16363716,856719,Dara O'Shea,Ipswich Town,Newcastle United,D,90,0,0,66,0.006684,0,0,0,True
+16363716,825719,Issa Diop,Ipswich Town,Newcastle United,D,45,0,0,36,0.00183615,0,0,0,True
+16363716,990821,Jacob Greaves,Ipswich Town,Newcastle United,D,90,0,0,64,0.0124578,0,0,0,True
+16363716,1930811,Abdoul Ouattara,Ipswich Town,Newcastle United,M,90,0,0,50,0.00821195,0,1,0,True
+16363716,371222,Saša Lukić,Ipswich Town,Newcastle United,M,45,0,0,22,0.00365639,0,0,0,True
+16363716,855845,Florentino Luís,Ipswich Town,Newcastle United,M,88,0,0,35,0.0116565,0,1,0,True
+16363716,963493,Leif Davis,Ipswich Town,Newcastle United,M,90,0,0,51,0.0224194,0,0,0,True
+16363716,1103589,Abdul Fatawu Issahaku,Ipswich Town,Newcastle United,F,90,0,0,56,0.406464,0,2,0,True
+16363716,973556,Julio Enciso,Ipswich Town,Newcastle United,F,73,0,0,35,0.114461,0,2,0,True
+16363716,1128844,Emersonn,Ipswich Town,Newcastle United,F,45,0,0,6,0.00104034,0,0,0,True
+16363716,886802,Cédric Kipré,Ipswich Town,Newcastle United,D,45,0,0,40,0.00461197,0,1,0,True
+16363716,856495,Azor Matusiwa,Ipswich Town,Newcastle United,M,45,0,0,32,0.0305362,0,2,0,True
+16363716,875137,Zian Flemming,Ipswich Town,Newcastle United,F,45,0,0,16,0.00676612,0,0,0,True
+16363716,921005,Jack Clarke,Ipswich Town,Newcastle United,F,17,0,0,15,0.198865,0,2,0,True
+16363716,1014801,Marcelino Núñez,Ipswich Town,Newcastle United,M,2,0,0,3,0.0410553,0,1,0,True
+16363716,963744,Lukáš Horníček,Newcastle United,Ipswich Town,G,90,0,0,29,0.00017735,0,0,0,False
+16363716,1400650,Lewis Miley,Newcastle United,Ipswich Town,D,90,0,0,55,0.00447384,0,0,0,False
+16363716,1014286,Malick Thiaw,Newcastle United,Ipswich Town,D,90,0,0,69,0.0967472,0,1,0,False
+16363716,99090,Dan Burn,Newcastle United,Ipswich Town,D,88,0,0,66,0.00228072,0,0,0,False
+16363716,1136730,Lewis Hall,Newcastle United,Ipswich Town,D,90,0,0,80,0.0222255,0,1,0,False
+16363716,975937,Jacob Ramsey,Newcastle United,Ipswich Town,M,88,0,0,58,0.0126303,0,0,0,False
+16363716,954056,Nico González,Newcastle United,Ipswich Town,M,90,0,0,74,0.171947,0,2,0,False
+16363716,372336,Jacob Murphy,Newcastle United,Ipswich Town,M,90,0,0,46,0.187215,2,2,2,False
+16363716,560128,Joelinton,Newcastle United,Ipswich Town,M,61,0,0,39,0.0732529,0,0,0,False
+16363716,855647,Harvey Barnes,Newcastle United,Ipswich Town,M,76,0,0,34,0.16269,0,1,0,False
+16363716,1149144,Matías Fernández-Pardo,Newcastle United,Ipswich Town,F,76,0,2,43,0.15383,0,3,0,False
+16363716,1868591,Aladji Bamba,Newcastle United,Ipswich Town,M,29,0,0,11,0.0380437,0,0,0,False
+16363716,1568123,Bazoumana Touré,Newcastle United,Ipswich Town,F,14,0,0,8,0.00131862,0,0,0,False
+16363716,1122603,William Osula,Newcastle United,Ipswich Town,F,14,0,0,8,0.00105358,0,0,0,False
+16363716,910046,Sven Botman,Newcastle United,Ipswich Town,D,2,0,0,5,0.00036636,0,0,0,False
+16363716,805123,Yoane Wissa,Newcastle United,Ipswich Town,F,2,0,0,3,0.00067965,0,0,0,False
+16363717,243609,Alisson,Liverpool FC,Leeds United,G,90,0,0,44,0.0048011,0,0,0,True
+16363717,318927,Joe Gomez,Liverpool FC,Leeds United,D,80,0,0,35,0.0108111,0,0,0,True
+16363717,925097,Ronald Araújo,Liverpool FC,Leeds United,D,90,0,0,62,0.00663526,0,1,0,True
+16363717,1445625,Jérémy Jacquet,Liverpool FC,Leeds United,D,90,1,0,67,0.00365674,0,0,0,True
+16363717,1097425,Miloš Kerkez,Liverpool FC,Leeds United,D,90,0,0,73,0.0131703,0,0,0,True
+16363717,869856,Dominik Szoboszlai,Liverpool FC,Leeds United,M,90,1,0,55,0.132368,0,4,0,True
+16363717,1445945,Trey Nyoni,Liverpool FC,Leeds United,M,90,0,0,90,0.0406502,0,0,0,True
+16363717,1145642,Víctor Muñoz,Liverpool FC,Leeds United,M,63,1,0,20,0.00789542,0,0,0,True
+16363717,1019322,Florian Wirtz,Liverpool FC,Leeds United,M,90,1,0,80,0.960109,3,5,0,True
+16363717,862967,Cody Gakpo,Liverpool FC,Leeds United,M,90,1,0,62,0.124335,0,3,0,True
+16363717,823941,Alexander Isak,Liverpool FC,Leeds United,F,80,0,0,19,0.0019052,0,1,0,True
+16363717,1881902,Rio Ngumoha,Liverpool FC,Leeds United,F,27,0,0,26,0.0220773,0,1,0,True
+16363717,970361,Jeremie Frimpong,Liverpool FC,Leeds United,D,10,0,0,13,0.327499,1,1,0,True
+16363717,1403111,Lewis Koumas,Liverpool FC,Leeds United,F,10,1,0,4,0.0021021,0,0,0,True
+16363717,980643,James Trafford,Leeds United,Liverpool FC,G,90,0,0,64,0.00391476,0,0,0,False
+16363717,827681,James Justin,Leeds United,Liverpool FC,D,90,0,0,65,0.00465677,0,0,0,False
+16363717,282229,Nico Elvedi,Leeds United,Liverpool FC,D,90,0,0,53,0.0119095,0,0,0,False
+16363717,1118177,Tarik Muharemović,Leeds United,Liverpool FC,D,90,1,0,64,0.0226512,0,0,0,False
+16363717,929132,Jayden Bogle,Leeds United,Liverpool FC,M,90,0,0,45,0.157237,1,1,0,False
+16363717,847097,Ethan Ampadu,Leeds United,Liverpool FC,M,90,0,0,79,0.113516,0,0,0,False
+16363717,871886,Ao Tanaka,Leeds United,Liverpool FC,M,80,0,0,63,0.177319,0,1,0,False
+16363717,834308,Gabriel Gudmundsson,Leeds United,Liverpool FC,M,90,0,0,56,0.0153554,0,1,0,False
+16363717,866191,Sean Longstaff,Leeds United,Liverpool FC,F,90,0,0,52,0.0383815,0,0,0,False
+16363717,355528,Harry Wilson,Leeds United,Liverpool FC,F,78,0,0,47,0.188567,1,1,0,False
+16363717,372344,Dominic Calvert-Lewin,Leeds United,Liverpool FC,F,90,1,0,35,0.00633731,0,1,0,False
+16363717,803185,Lukas Nmecha,Leeds United,Liverpool FC,F,12,0,0,9,0.0027268,0,0,0,False
+16363717,911679,Ilia Gruev,Leeds United,Liverpool FC,M,10,0,0,7,0.00049022,0,0,0,False
+16363719,824509,Gianluigi Donnarumma,Manchester City,Chelsea,G,90,0,0,28,0.00030911,0,0,0,True
+16363719,1194333,Abdukodir Khusanov,Manchester City,Chelsea,D,90,0,0,111,0.0254794,0,0,0,True
+16363719,318941,Rúben Dias,Manchester City,Chelsea,D,90,0,0,110,0.014503,0,0,0,True
+16363719,877994,Marc Guéhi,Manchester City,Chelsea,D,90,0,0,108,0.0110067,0,0,0,True
+16363719,964994,Joško Gvardiol,Manchester City,Chelsea,D,90,0,0,56,0.199747,0,0,0,True
+16363719,1564180,Ayyoub Bouaddi,Manchester City,Chelsea,M,82,0,0,74,0.0165371,0,0,0,True
+16363719,994546,Elliot Anderson,Manchester City,Chelsea,M,90,0,0,106,0.537245,1,3,1,True
+16363719,934354,Antoine Semenyo,Manchester City,Chelsea,M,45,0,0,27,0.0140648,0,0,0,True
+16363719,974505,Enzo Fernández,Manchester City,Chelsea,M,90,0,0,106,0.136087,1,2,0,True
+16363719,934386,Jérémy Doku,Manchester City,Chelsea,M,90,0,0,77,0.298467,1,3,1,True
+16363719,839956,Erling Haaland,Manchester City,Chelsea,F,90,3,1,36,0.0152233,0,0,0,True
+16363719,914309,Iliman Ndiaye,Manchester City,Chelsea,F,45,0,1,31,0.023334,0,0,0,True
+16363719,979128,Rayan Cherki,Manchester City,Chelsea,M,8,0,0,16,0.0145383,0,1,0,True
+16363719,158263,Emiliano Martínez,Chelsea,Manchester City,G,90,0,0,52,0.00045372,0,0,0,False
+16363719,1397736,Marco Palestra,Chelsea,Manchester City,D,76,0,0,46,0.00198359,0,0,0,False
+16363719,1403050,Josh Acheampong,Chelsea,Manchester City,D,90,0,0,59,0.00347416,0,0,0,False
+16363719,996911,Levi Colwill,Chelsea,Manchester City,D,90,0,1,46,0.00379985,0,0,0,False
+16363719,1010421,Pep Chavarría,Chelsea,Manchester City,D,90,0,0,36,0.00184574,0,0,0,False
+16363719,1069488,Roméo Lavia,Chelsea,Manchester City,M,90,0,0,65,0.0218922,0,1,0,False
+16363719,987650,Moisés Caicedo,Chelsea,Manchester City,M,76,0,0,46,0.0175113,0,1,0,False
+16363719,982780,Cole Palmer,Chelsea,Manchester City,M,90,0,1,46,0.0193141,0,0,0,False
+16363719,948261,Morgan Rogers,Chelsea,Manchester City,M,90,0,1,39,0.0147179,0,1,0,False
+16363719,879349,Pedro Neto,Chelsea,Manchester City,M,90,0,0,31,0.47988,1,2,2,False
+16363719,1048333,Emmanuel Emegha,Chelsea,Manchester City,F,26,0,0,7,0.00242261,0,0,0,False
+16363719,33902,Danny Welbeck,Chelsea,Manchester City,F,40,0,0,17,0.00249395,0,0,0,False
+16363719,42694,Jordan Henderson,Chelsea,Manchester City,M,24,0,0,6,6.552e-05,0,0,0,False
+16363719,996958,Malo Gusto,Chelsea,Manchester City,D,14,0,0,7,0.0,0,0,0,False
+16363719,1597265,Estêvão,Chelsea,Manchester City,F,14,0,0,11,8.295e-05,0,0,0,False
+16363709,581310,David Raya,Arsenal,Bournemouth,G,90,0,0,35,0.00188309,0,0,0,True
+16363709,846036,Ben White,Arsenal,Bournemouth,D,90,0,0,71,0.0782383,0,0,0,True
+16363709,941168,William Saliba,Arsenal,Bournemouth,D,90,0,0,53,0.00494359,0,0,0,True
+16363709,869792,Gabriel Magalhães,Arsenal,Bournemouth,D,90,0,0,59,0.00363538,0,0,0,True
+16363709,957602,Riccardo Calafiori,Arsenal,Bournemouth,D,71,0,0,45,0.0382508,0,1,0,True
+16363709,856714,Declan Rice,Arsenal,Bournemouth,M,90,0,0,91,0.523263,1,3,0,True
+16363709,866469,Bruno Guimarães,Arsenal,Bournemouth,M,89,0,1,62,0.0681539,0,0,0,True
+16363709,966547,Noni Madueke,Arsenal,Bournemouth,M,72,0,0,45,0.0730131,0,0,0,True
+16363709,547410,Martin Ødegaard,Arsenal,Bournemouth,M,90,0,2,77,0.275456,1,2,0,True
+16363709,1031259,Christos Tzolis,Arsenal,Bournemouth,M,82,1,0,46,0.545826,0,3,1,True
+16363709,836705,Kai Havertz,Arsenal,Bournemouth,F,82,0,1,43,0.035347,0,0,0,True
+16363709,1002837,Piero Hincapié,Arsenal,Bournemouth,D,19,0,0,14,0.00070104,0,0,0,True
+16363709,1917626,Max Dowman,Arsenal,Bournemouth,F,18,0,0,8,0.0172839,0,0,0,True
+16363709,864921,Eberechi Eze,Arsenal,Bournemouth,M,8,0,0,9,0.0376308,0,0,0,True
+16363709,804508,Viktor Gyökeres,Arsenal,Bournemouth,F,8,1,0,9,0.00261308,0,0,0,True
+16363709,1423711,Myles Lewis-Skelly,Arsenal,Bournemouth,D,1,0,0,5,0.00195829,0,0,0,True
+16363709,882604,Đorđe Petrović,Bournemouth,Arsenal,G,90,0,0,32,2.978e-05,0,0,0,False
+16363709,44566,Adam Smith,Bournemouth,Arsenal,D,64,0,0,33,0.00767491,0,0,0,False
+16363709,1156586,James Hill,Bournemouth,Arsenal,D,90,0,1,70,0.0133795,0,0,0,False
+16363709,1006069,António Silva,Bournemouth,Arsenal,D,90,0,0,77,0.018232,0,0,0,False
+16363709,999028,Adrien Truffert,Bournemouth,Arsenal,D,90,0,0,67,0.00797316,0,0,0,False
+16363709,800419,Tyler Adams,Bournemouth,Arsenal,M,90,0,0,71,0.385168,0,1,0,False
+16363709,1104986,Alex Scott,Bournemouth,Arsenal,M,90,1,0,61,0.0337865,0,0,0,False
+16363709,1464966,Rayan,Bournemouth,Arsenal,M,82,0,0,33,0.0195405,0,0,0,False
+16363709,851596,Justin Kluivert,Bournemouth,Arsenal,M,64,0,0,32,0.786413,1,7,1,False
+16363709,895576,Marcus Tavernier,Bournemouth,Arsenal,M,72,0,0,38,0.0395022,0,1,0,False
+16363709,998490,Evanilson,Bournemouth,Arsenal,F,72,0,0,19,0.0132816,0,2,0,False
+16363709,322391,Ryan Christie,Bournemouth,Arsenal,M,26,0,0,32,0.0081986,0,0,0,False
+16363709,1426228,Eli Junior Kroupi,Bournemouth,Arsenal,F,26,0,0,18,0.0466251,0,0,0,False
+16363709,855731,David Brooks,Bournemouth,Arsenal,M,18,0,0,13,0.00331943,0,0,0,False
+16363709,991478,Amine Adli,Bournemouth,Arsenal,F,18,0,0,17,0.0221941,0,2,0,False
+16363709,1154861,Ben Gannon-Doak,Bournemouth,Arsenal,F,8,0,0,8,0.00314066,0,0,0,False
+16363710,994363,Bart Verbruggen,Brighton & Hove Albion,Everton,G,90,0,0,45,0.00020912,0,0,0,True
+16363710,825844,Ferdi Kadıoğlu,Brighton & Hove Albion,Everton,D,80,0,0,57,0.126855,0,2,0,True
+16363710,1405212,Luka Vušković,Brighton & Hove Albion,Everton,D,90,0,0,77,0.0106832,0,0,0,True
+16363710,836675,Pascal Struijk,Brighton & Hove Albion,Everton,D,90,0,0,65,0.00829938,0,1,0,True
+16363710,788784,Olivier Boscagli,Brighton & Hove Albion,Everton,D,81,0,0,70,0.194388,1,2,0,True
+16363710,959628,Mats Wieffer,Brighton & Hove Albion,Everton,M,90,0,0,65,0.011964,0,0,0,True
+16363710,48480,Pascal Groß,Brighton & Hove Albion,Everton,M,90,0,1,66,0.0683626,0,2,0,True
+16363710,1065588,Diego Gómez,Brighton & Hove Albion,Everton,M,89,0,0,63,0.497726,1,3,2,True
+16363710,1142315,Jack Hinshelwood,Brighton & Hove Albion,Everton,M,73,1,0,29,0.214748,0,0,0,True
+16363710,997152,Maxim De Cuyper,Brighton & Hove Albion,Everton,M,90,0,0,47,0.12924,0,3,0,True
+16363710,1416535,Charalampos Kostoulas,Brighton & Hove Albion,Everton,F,73,0,1,41,0.0193575,0,0,0,True
+16363710,1036269,Yasin Ayari,Brighton & Hove Albion,Everton,M,17,0,0,2,0.00266731,0,0,0,True
+16363710,946695,Georginio Rutter,Brighton & Hove Albion,Everton,F,17,0,0,4,0.00077091,0,0,0,True
+16363710,988333,Costinha,Brighton & Hove Albion,Everton,D,10,0,0,6,5.31e-06,0,0,0,True
+16363710,1049534,Jaouen Hadjam,Brighton & Hove Albion,Everton,D,9,0,0,9,5.09e-06,0,0,0,True
+16363710,888340,Michael Svoboda,Brighton & Hove Albion,Everton,D,1,0,0,0,0.0,0,0,0,True
+16363710,138530,Jordan Pickford,Everton,Brighton & Hove Albion,G,90,0,0,55,0.05052,0,0,0,False
+16363710,1064082,Merlin Röhl,Everton,Brighton & Hove Albion,D,88,0,0,59,0.0454634,0,1,1,False
+16363710,145188,James Tarkowski,Everton,Brighton & Hove Albion,D,90,0,0,88,0.0265852,0,0,0,False
+16363710,979563,Jarrad Branthwaite,Everton,Brighton & Hove Albion,D,90,0,0,62,0.00658263,0,1,0,False
+16363710,876643,Vitaliy Mykolenko,Everton,Brighton & Hove Albion,D,90,0,0,89,0.0190905,0,0,0,False
+16363710,1008471,Hayden Hackney,Everton,Brighton & Hove Albion,M,63,0,0,39,0.00500137,0,2,0,False
+16363710,927361,James Garner,Everton,Brighton & Hove Albion,M,90,0,0,86,0.0900283,0,2,0,False
+16363710,1174472,Tyler Dibling,Everton,Brighton & Hove Albion,M,90,0,1,45,0.00760563,0,0,0,False
+16363710,861970,Kiernan Dewsbury-Hall,Everton,Brighton & Hove Albion,M,90,0,0,59,0.046808,0,2,0,False
+16363710,189061,Jack Grealish,Everton,Brighton & Hove Albion,M,63,0,0,32,0.0142004,0,0,0,False
+16363710,1395746,Thierno Barry,Everton,Brighton & Hove Albion,F,63,0,0,16,0.00023238,0,0,0,False
+16363710,1017392,Carlos Alcaraz,Everton,Brighton & Hove Albion,M,27,1,0,25,0.0386263,0,1,0,False
+16363710,1627560,Harrison Armstrong,Everton,Brighton & Hove Albion,M,27,0,0,38,0.0197171,0,0,0,False
+16363710,1403061,Tyrique George,Everton,Brighton & Hove Albion,F,27,0,0,26,0.0268415,0,0,0,False
+16363710,1085180,Brennan Johnson,Everton,Brighton & Hove Albion,F,8,0,0,0,0.0,0,0,0,False
+16363720,1012928,Robin Roefs,Sunderland,Nottingham Forest,G,90,0,0,52,0.00815753,0,0,0,True
+16363720,780014,Nordi Mukiele,Sunderland,Nottingham Forest,D,90,0,0,81,0.321036,1,2,1,True
+16363720,794953,Kevin Danso,Sunderland,Nottingham Forest,D,90,0,0,61,0.0201871,0,1,0,True
+16363720,365812,Luke O'Nien,Sunderland,Nottingham Forest,D,90,0,1,61,0.00549122,0,0,0,True
+16363720,989034,Trai Hume,Sunderland,Nottingham Forest,M,90,0,0,53,0.694464,1,1,1,True
+16363720,2137673,Jules Ahoka,Sunderland,Nottingham Forest,M,90,0,0,59,0.0403104,0,0,0,True
+16363720,1394089,Chris Rigg,Sunderland,Nottingham Forest,M,90,0,0,44,0.00295378,0,0,0,True
+16363720,831424,Reinildo Mandava,Sunderland,Nottingham Forest,M,90,0,0,47,0.00534571,0,0,0,True
+16363720,1116571,Nilson Angulo,Sunderland,Nottingham Forest,F,77,0,0,26,0.028745,0,1,0,True
+16363720,1142675,Chemsdine Talbi,Sunderland,Nottingham Forest,F,40,0,0,8,0.00064884,0,0,0,True
+16363720,877980,Wilson Isidor,Sunderland,Nottingham Forest,F,45,0,1,19,0.00046922,0,0,0,True
+16363720,1195784,Malick Fofana,Sunderland,Nottingham Forest,F,50,0,0,13,0.00235747,0,0,0,True
+16363720,910048,Brian Brobbey,Sunderland,Nottingham Forest,F,45,0,0,15,0.00597179,0,1,0,True
+16363720,1128532,Habib Diarra,Sunderland,Nottingham Forest,M,13,0,0,13,0.00659044,0,0,0,True
+16363720,78152,Matz Sels,Nottingham Forest,Sunderland,G,90,0,0,37,0.00166625,0,0,0,False
+16363720,1170722,Jair,Nottingham Forest,Sunderland,D,90,0,0,71,0.0486167,0,1,0,False
+16363720,1394342,Ousmane Diomande,Nottingham Forest,Sunderland,D,90,1,0,68,0.00700617,0,0,0,False
+16363720,1199282,Murillo,Nottingham Forest,Sunderland,D,90,0,0,77,0.0283149,0,0,0,False
+16363720,870360,Daniel Muñoz,Nottingham Forest,Sunderland,M,90,0,0,53,0.0143284,0,0,0,False
+16363720,846252,Ryan Yates,Nottingham Forest,Sunderland,M,62,0,0,53,0.00806453,0,1,0,False
+16363720,791079,Xaver Schlager,Nottingham Forest,Sunderland,M,90,0,0,63,0.0230027,0,0,0,False
+16363720,927356,Neco Williams,Nottingham Forest,Sunderland,M,90,0,0,45,0.0495532,0,1,0,False
+16363720,944327,Dan Ndoye,Nottingham Forest,Sunderland,F,70,0,1,26,0.0128439,1,2,1,False
+16363720,865912,Morgan Gibbs-White,Nottingham Forest,Sunderland,F,90,0,0,72,0.210408,1,2,0,False
+16363720,997087,Liam Delap,Nottingham Forest,Sunderland,F,84,0,1,26,0.0208586,0,2,0,False
+16363720,843754,Ibrahim Sangaré,Nottingham Forest,Sunderland,M,28,0,0,30,0.0357152,0,0,0,False
+16363720,867442,Callum Hudson Odoi,Nottingham Forest,Sunderland,F,20,0,0,21,0.00645063,0,1,0,False
+16363720,50480,Chris Wood,Nottingham Forest,Sunderland,F,12,0,0,7,0.00052881,0,0,0,False
+16363712,1005800,Carl Rushworth,Coventry City,Aston Villa,G,90,0,0,55,0.00262052,0,0,0,True
+16363712,1033352,Bobby Thomas,Coventry City,Aston Villa,D,90,0,0,60,0.00510489,0,0,0,True
+16363712,855864,Ethan Pinnock,Coventry City,Aston Villa,D,90,0,0,66,0.00326866,0,0,0,True
+16363712,1402791,Stephen Mfuni,Coventry City,Aston Villa,D,90,0,0,55,0.00274045,0,0,0,True
+16363712,948723,Milan van Ewijk,Coventry City,Aston Villa,M,90,0,0,75,0.0107997,0,0,0,True
+16363712,837011,Victor Torp,Coventry City,Aston Villa,M,73,0,0,64,0.216935,0,4,0,True
+16363712,837495,Gustavo Hamer,Coventry City,Aston Villa,M,90,0,0,68,0.0662044,0,0,0,True
+16363712,791985,Jay DaSilva,Coventry City,Aston Villa,M,65,0,0,36,0.00842913,0,0,0,True
+16363712,978927,Tatsuhiro Sakamoto,Coventry City,Aston Villa,F,73,0,0,43,0.0852767,0,3,0,True
+16363712,979565,Jack Rudoni,Coventry City,Aston Villa,F,90,0,0,59,0.0309518,0,2,0,True
+16363712,846061,Brandon Thomas-Asante,Coventry City,Aston Villa,F,73,0,0,18,0.00224576,0,0,0,True
+16363712,861315,Ephron Mason-Clark,Coventry City,Aston Villa,M,25,0,0,3,0.0,0,0,0,True
+16363712,1986794,Caleb Yirenkyi,Coventry City,Aston Villa,M,17,0,0,14,0.00375017,0,1,0,True
+16363712,911851,Yann Gboho,Coventry City,Aston Villa,F,17,0,0,9,0.00243851,0,0,0,True
+16363712,1514916,Sidiki Cherif,Coventry City,Aston Villa,F,17,0,0,4,0.00022069,0,0,0,True
+16363712,905351,Zion Suzuki,Aston Villa,Coventry City,G,90,0,0,53,0.00033418,0,0,0,False
+16363712,980637,Taylor Harwood-Bellis,Aston Villa,Coventry City,D,90,0,0,47,0.0882683,0,1,0,False
+16363712,143334,Victor Lindelöf,Aston Villa,Coventry City,D,57,0,0,34,0.00569112,0,1,0,False
+16363712,303638,Tyrone Mings,Aston Villa,Coventry City,D,75,0,0,56,0.00179528,0,0,0,False
+16363712,976263,Ian Maatsen,Aston Villa,Coventry City,D,90,0,0,69,0.0211999,0,0,0,False
+16363712,826204,Boubacar Kamara,Aston Villa,Coventry City,M,90,0,0,42,0.0130317,0,0,0,False
+16363712,184661,Leon Goretzka,Aston Villa,Coventry City,M,7,0,0,9,0.00315764,0,0,0,False
+16363712,1590918,Ibrahim Mbaye,Aston Villa,Coventry City,M,75,0,0,30,0.0101742,0,1,0,False
+16363712,250223,John McGinn,Aston Villa,Coventry City,M,90,0,0,48,0.753783,2,5,1,False
+16363712,1518931,Johan Manzambi,Aston Villa,Coventry City,M,56,0,1,40,0.638857,1,1,1,False
+16363712,1085381,Nicolas Jackson,Aston Villa,Coventry City,F,90,0,3,32,0.0279197,0,0,0,False
+16363712,1015267,João Gomes,Aston Villa,Coventry City,M,83,0,0,42,0.00584685,0,0,0,False
+16363712,783126,Emiliano Buendía,Aston Villa,Coventry City,M,34,0,0,26,0.617502,1,1,1,False
+16363712,833956,Matty Cash,Aston Villa,Coventry City,D,33,0,0,18,0.0046857,0,1,0,False
+16363712,864169,Pau Torres,Aston Villa,Coventry City,D,15,0,0,12,0.0001536,0,0,0,False
+16363712,1631879,Alysson,Aston Villa,Coventry City,F,15,1,2,11,0.0,0,0,0,False
+16363713,788134,Dean Henderson,Crystal Palace,Manchester United,G,90,0,0,51,0.00108299,0,0,0,True
+16363713,931844,Chris Richards,Crystal Palace,Manchester United,D,90,0,0,47,0.00440483,0,0,0,True
+16363713,827243,Axel Disasi,Crystal Palace,Manchester United,D,90,0,0,68,0.00332945,0,0,0,True
+16363713,1471671,Jaydee Canvot,Crystal Palace,Manchester United,D,90,0,0,64,0.00207888,0,0,0,True
+16363713,859773,Óscar Mingueza,Crystal Palace,Manchester United,M,72,0,0,43,0.0145005,0,0,0,True
+16363713,1109771,Adam Wharton,Crystal Palace,Manchester United,M,90,0,0,44,0.012484,0,1,0,True
+16363713,794338,Daichi Kamada,Crystal Palace,Manchester United,M,90,0,0,62,0.00739129,0,0,0,True
+16363713,802695,Ben Chilwell,Crystal Palace,Manchester United,M,90,0,0,59,0.0742778,1,2,0,True
+16363713,1106824,Darío Osorio,Crystal Palace,Manchester United,F,77,0,0,38,0.718542,2,3,2,True
+16363713,984624,Yéremy Pino,Crystal Palace,Manchester United,F,86,0,0,52,0.0475222,0,1,0,True
+16363713,848276,Jean-Philippe Mateta,Crystal Palace,Manchester United,F,90,2,2,28,0.00464213,0,0,0,True
+16363713,1403362,Anan Khalaili,Crystal Palace,Manchester United,D,18,0,0,11,7.86e-06,0,0,0,True
+16363713,355796,Jefferson Lerma,Crystal Palace,Manchester United,M,13,0,0,5,1.272e-05,0,0,0,True
+16363713,935543,Dwight McNeil,Crystal Palace,Manchester United,F,11,0,0,1,0.0,0,0,0,True
+16363713,964753,Senne Lammens,Manchester United,Crystal Palace,G,90,0,0,35,0.00025415,0,0,0,False
+16363713,843200,Diogo Dalot,Manchester United,Crystal Palace,D,87,0,0,93,0.0477683,0,0,0,False
+16363713,149380,Harry Maguire,Manchester United,Crystal Palace,D,90,0,0,98,0.0185904,0,1,0,False
+16363713,1445799,Ayden Heaven,Manchester United,Crystal Palace,D,63,0,0,48,0.00163309,0,0,0,False
+16363713,190839,Luke Shaw,Manchester United,Crystal Palace,D,90,0,0,77,0.0316306,0,2,0,False
+16363713,331737,Youri Tielemans,Manchester United,Crystal Palace,M,63,0,0,77,0.0508416,0,2,0,False
+16363713,1105779,Andrey Santos,Manchester United,Crystal Palace,M,72,0,0,53,0.0175437,0,1,0,False
+16363713,927083,Bryan Mbeumo,Manchester United,Crystal Palace,M,90,0,1,39,0.0700108,0,2,0,False
+16363713,288205,Bruno Fernandes,Manchester United,Crystal Palace,M,90,0,0,96,0.551039,1,6,0,False
+16363713,836694,Mason Mount,Manchester United,Crystal Palace,M,90,0,0,68,0.223582,0,2,0,False
+16363713,917007,Joshua Zirkzee,Manchester United,Crystal Palace,F,45,1,0,22,0.0568119,0,2,0,False
+16363713,814590,Marcus Rashford,Manchester United,Crystal Palace,F,45,0,0,33,0.579181,1,2,1,False
+16363713,1397168,Patrick Dorgu,Manchester United,Crystal Palace,D,27,0,0,35,0.0168556,0,0,0,False
+16363713,1142175,Kobbie Mainoo,Manchester United,Crystal Palace,M,27,0,0,38,0.0459033,0,3,0,False
+16363713,1465865,Shea Lacey,Manchester United,Crystal Palace,F,18,0,0,16,0.0115494,0,0,0,False
+16363713,971037,Amad Diallo,Manchester United,Crystal Palace,F,10,0,0,13,0.0113339,0,0,0,False
+17371068,953414,Konstantinos Tzolakis,Hull City,Tottenham Hotspur,G,90,0,0,52,0.00254338,0,0,0,True
+17371068,827587,Lewie Coyle,Hull City,Tottenham Hotspur,D,78,0,0,24,0.0382532,0,1,0,True
+17371068,307274,Semi Ajayi,Hull City,Tottenham Hotspur,D,90,0,0,30,0.0006634,0,0,0,True
+17371068,100578,John Egan,Hull City,Tottenham Hotspur,D,90,0,0,34,0.00245296,0,0,0,True
+17371068,1458073,Nobel Mendy,Hull City,Tottenham Hotspur,D,90,0,0,44,0.00034883,0,1,0,True
+17371068,931304,Ryan Giles,Hull City,Tottenham Hotspur,D,68,0,0,25,0.141265,0,1,0,True
+17371068,140479,Matt Crooks,Hull City,Tottenham Hotspur,M,78,0,0,17,0.0009649,0,0,0,True
+17371068,1012657,Lucas Gourna-Douath,Hull City,Tottenham Hotspur,M,90,0,0,26,0.0103146,0,0,0,True
+17371068,864474,Regan Slater,Hull City,Tottenham Hotspur,M,90,0,0,23,0.0980376,0,1,0,True
+17371068,367228,Oliver McBurnie,Hull City,Tottenham Hotspur,F,56,0,1,19,0.00162827,0,0,0,True
+17371068,911039,Sorba Thomas,Hull City,Tottenham Hotspur,F,69,0,0,13,0.00185907,0,0,0,True
+17371068,1462742,Ilyas Ansah,Hull City,Tottenham Hotspur,F,34,0,0,12,0.00707307,0,0,0,True
+17371068,1125839,Mohamed Belloumi,Hull City,Tottenham Hotspur,F,22,0,0,15,0.00612281,0,1,0,True
+17371068,1087514,Brooke Norton-Cuffy,Hull City,Tottenham Hotspur,D,21,0,0,5,1.24e-06,0,0,0,True
+17371068,1646783,Lucas Herrington,Hull City,Tottenham Hotspur,D,12,0,0,2,8.9e-07,0,0,0,True
+17371068,1427971,Jens Hjertø-Dahl,Hull City,Tottenham Hotspur,M,12,0,0,7,0.00029815,0,0,0,True
+17371068,1031251,Antonín Kinský,Tottenham Hotspur,Hull City,G,90,0,0,48,0.00060404,0,0,0,False
+17371068,913654,Pedro Porro,Tottenham Hotspur,Hull City,D,90,1,0,107,0.446322,1,4,0,False
+17371068,352668,Tosin Adarabioyo,Tottenham Hotspur,Hull City,D,45,1,0,52,0.0202328,0,0,0,False
+17371068,998247,Micky van de Ven,Tottenham Hotspur,Hull City,D,90,0,0,114,0.0452067,0,1,0,False
+17371068,262911,Andy Robertson,Tottenham Hotspur,Hull City,D,71,0,0,79,0.133688,1,2,0,False
+17371068,1142335,Archie Gray,Tottenham Hotspur,Hull City,M,80,0,0,43,0.0133534,0,0,0,False
+17371068,791190,Rodrigo Bentancur,Tottenham Hotspur,Hull City,M,90,0,0,101,0.0480967,0,1,0,False
+17371068,905163,Mohammed Kudus,Tottenham Hotspur,Hull City,M,90,0,0,67,0.156379,0,2,0,False
+17371068,356398,James Maddison,Tottenham Hotspur,Hull City,M,80,1,0,61,0.569047,0,2,0,False
+17371068,1471591,Luca Williams-Barnett,Tottenham Hotspur,Hull City,M,72,0,0,50,0.121649,0,1,0,False
+17371068,361420,Dominic Solanke,Tottenham Hotspur,Hull City,F,90,0,0,34,0.159784,0,0,0,False
+17371068,830659,Marcos Senesi,Tottenham Hotspur,Hull City,D,45,0,0,49,0.0326074,0,0,0,False
+17371068,983572,Destiny Udogie,Tottenham Hotspur,Hull City,D,19,0,0,24,0.0166859,0,1,0,False
+17371068,1048888,Mathys Tel,Tottenham Hotspur,Hull City,F,18,0,0,24,0.00689649,0,0,0,False
+17371068,928124,Dejan Kulusevski,Tottenham Hotspur,Hull City,M,10,0,0,13,0.0129776,0,1,0,False
+17371068,873554,Omar Marmoush,Tottenham Hotspur,Hull City,F,10,0,0,9,0.00703546,0,0,0,False

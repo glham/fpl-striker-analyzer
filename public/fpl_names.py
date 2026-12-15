@@ -13,7 +13,8 @@ SHORT = {'Forest': "Nott'm Forest", 'Tottenham': 'Spurs', 'Hull': 'Hull City',
          'Coventry': 'Coventry City', 'Ipswich': 'Ipswich Town'}
 
 ALIAS = {('alisson', 'Liverpool'): 'a.becker',
-         ('lewis miley', 'Newcastle'): 'l.miley'}  # else matches Mason Miley
+         ('lewis miley', 'Newcastle'): 'l.miley',  # else matches Mason Miley
+         ('timur tuterov', 'Sunderland'): 'tutierov'}  # FPL transliteration
 
 
 def fpl_team(name):
